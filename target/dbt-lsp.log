@@ -1,0 +1,1916 @@
+==================== 2026-05-05T03:53:24.229061Z | fe16915c-49d5-43ae-8fa7-a6050fdfeb17 ====================
+03:53:24.232097 [info ]: Starting dbt LSP server
+03:53:24.232760 [info ]: Connecting to LSP client on port 8000
+03:53:24.241410 [info ]: Successfully connected to LSP client
+03:53:24.241491 [info ]: Creating LSP service...
+03:53:24.484941 [info ]: Creating LSP server...
+03:53:24.484971 [info ]: Starting LSP server...
+==================== 2026-05-05T04:20:50.880462Z | dfe587a2-d1ee-4b6d-90e4-2089d94d8059 ====================
+04:20:50.880644 [info ]: Starting dbt LSP server
+04:20:50.880724 [info ]: Connecting to LSP client on port 8000
+04:20:50.885640 [info ]: Successfully connected to LSP client
+04:20:50.885689 [info ]: Creating LSP service...
+04:20:51.007207 [info ]: Creating LSP server...
+04:20:51.007256 [info ]: Starting LSP server...
+==================== 2026-05-07T03:43:10.678461Z | a9e49b61-608c-4ea2-9e4a-81207922d0fa ====================
+03:43:10.681206 [info ]: Starting dbt LSP server
+03:43:10.681318 [info ]: Connecting to LSP client on port 8000
+03:43:10.687060 [info ]: Successfully connected to LSP client
+03:43:10.687099 [info ]: Creating LSP service...
+03:43:10.888980 [info ]: Creating LSP server...
+03:43:10.889022 [info ]: Starting LSP server...
+03:54:09.852111 [info ]: Started loading project
+03:54:09.889911 [info ]: Finished loading project [  0.04s]
+03:54:20.021123 [info ]: Started loading project
+03:54:20.040636 [info ]: Finished loading project [  0.02s]
+==================== 2026-05-07T04:04:07.868277Z | 5cc3f0c1-9bf1-4dfb-82b8-ac5c83b22f41 ====================
+04:04:07.868468 [info ]: Starting dbt LSP server
+04:04:07.868656 [info ]: Connecting to LSP client on port 8000
+04:04:07.873157 [info ]: Successfully connected to LSP client
+04:04:07.873235 [info ]: Creating LSP service...
+04:04:07.989112 [info ]: Creating LSP server...
+04:04:07.989148 [info ]: Starting LSP server...
+04:04:08.224246 [info ]: Loading ~/.dbt/profiles.yml
+04:08:40.099520 [info ]: Started loading project
+04:08:40.121402 [info ]: Loading ~/.dbt/profiles.yml
+04:08:40.138455 [debug]:    Started loading packages
+04:08:40.231895 [debug]:     Loaded [  0.09s] packages
+04:08:40.235080 [info ]: Started parsing
+04:08:40.299543 [info ]: Finished loading project [  0.20s]
+04:08:40.361270 [debug]: Finished parsing models\customers.sql [  0.02s]
+04:08:40.363785 [info ]: Finished parsing [  0.13s]
+04:08:40.378790 [info ]: DOWNLOADING deferral manifest
+04:08:41.187175 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+04:08:41.197353 [info ]: Cached model count updated: 1 models (estimate)
+04:08:41.197397 [info ]: Cached model count updated: 1 models (accurate)
+04:08:41.198981 [info ]: Started scheduling
+04:08:41.199528 [info ]: Finished scheduling [  0.00s]
+04:08:41.200417 [debug]: Compilation - 0 nodes selected: {}
+04:08:41.200648 [warn ]: dbt1092: The selection criterion '' does not match any enabled nodes
+04:08:41.200679 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+04:08:41.200720 [info ]: Started scheduling
+04:08:41.200930 [info ]: Finished scheduling [  0.00s]
+04:08:41.212284 [info ]: DOWNLOADING deferral manifest
+04:08:41.948539 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+04:08:42.377917 [info ]: Started building task graph
+04:08:42.378810 [info ]: Finished building task graph [  0.00s]
+04:08:42.390364 [info ]: Started scheduling
+04:08:42.390446 [info ]: Finished scheduling [  0.00s]
+04:08:42.392796 [info ]: Cached model count updated: 1 models (accurate)
+04:08:44.166532 [info ]: Started loading project
+04:08:44.191232 [info ]: Loading ~/.dbt/profiles.yml
+04:08:44.462042 [info ]: Cached model count updated: 1 models (estimate)
+04:08:44.462095 [info ]: Cached model count updated: 1 models (accurate)
+04:08:44.462146 [info ]: Started scheduling
+04:08:44.462231 [info ]: Finished scheduling [  0.00s]
+04:08:44.462258 [debug]: Compilation - 1 nodes selected: {"model.jaffle_shop.customers"}
+04:08:44.475064 [info ]: DOWNLOADING deferral manifest
+04:08:44.475354 [info ]: Finished loading project [  0.31s]
+04:08:45.199863 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+04:08:45.504218 [info ]: Started building task graph
+04:08:45.504355 [info ]: Finished building task graph [  0.00s]
+04:08:45.537962 [info ]: Started rendering (1 nodes)
+04:08:45.539300 [info ]: Started model dbt_dmwaniki.customers
+04:08:45.539458 [debug]: Started rendering model dbt_dmwaniki.customers
+04:08:45.597769 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+04:08:45.601179 [debug]: Finished rendering [  0.06s] model dbt_dmwaniki.customers [success]
+04:08:45.601238 [info ]: Finished rendering [  0.06s] (1 nodes, 0 skipped, 0 errors)
+04:08:45.601723 [info ]: Started analyzing (1 nodes)
+04:08:45.601753 [debug]: Started analyzing model dbt_dmwaniki.customers
+04:08:45.651873 [debug]: Finished analyzing [  0.05s] model dbt_dmwaniki.customers [success]
+04:08:45.651966 [info ]: Finished analyzing [  0.05s] (1 nodes, 0 skipped, 0 errors)
+04:08:45.651986 [info ]:  Succeeded [  0.11s] model dbt_dmwaniki.customers (view)
+04:08:45.660069 [info ]: Started scheduling
+04:08:45.660186 [info ]: Finished scheduling [  0.00s]
+04:08:45.665445 [info ]: Cached model count updated: 1 models (accurate)
+04:14:15.740048 [info ]: Started loading project
+04:14:15.758215 [info ]: Loading ~/.dbt/profiles.yml
+04:14:15.888592 [info ]: Finished loading project [  0.15s]
+04:14:15.889889 [info ]: Cached model count updated: 1 models (accurate)
+04:14:17.629713 [info ]: Started loading project
+04:14:17.656233 [info ]: Loading ~/.dbt/profiles.yml
+04:14:17.882875 [info ]: Cached model count updated: 1 models (estimate)
+04:14:17.882921 [info ]: Cached model count updated: 1 models (accurate)
+04:14:17.882968 [info ]: Started scheduling
+04:14:17.883061 [info ]: Finished scheduling [  0.00s]
+04:14:17.883090 [debug]: Compilation - 1 nodes selected: {"model.jaffle_shop.customers"}
+04:14:17.894467 [info ]: DOWNLOADING deferral manifest
+04:14:17.895217 [info ]: Finished loading project [  0.27s]
+04:14:18.619368 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+04:14:18.914689 [info ]: Started building task graph
+04:14:18.914798 [info ]: Finished building task graph [  0.00s]
+04:14:18.915016 [info ]: Started rendering (1 nodes)
+04:14:18.915059 [info ]: Started model dbt_dmwaniki.customers
+04:14:18.915079 [debug]: Started rendering model dbt_dmwaniki.customers
+04:14:18.940662 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+04:14:18.940910 [debug]: Finished rendering [  0.03s] model dbt_dmwaniki.customers [success]
+04:14:18.940937 [info ]: Finished rendering [  0.03s] (1 nodes, 0 skipped, 0 errors)
+04:14:18.940971 [info ]: Started analyzing (1 nodes)
+04:14:18.940982 [debug]: Started analyzing model dbt_dmwaniki.customers
+04:14:18.942722 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.customers [success]
+04:14:18.942757 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+04:14:18.942774 [info ]:  Succeeded [  0.03s] model dbt_dmwaniki.customers (view)
+04:14:18.949479 [info ]: Started scheduling
+04:14:18.949543 [info ]: Finished scheduling [  0.00s]
+04:14:18.953797 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-05-13T13:33:45.221627Z | 8ec37941-0da9-40a8-927b-19caa6448ca3 ====================
+13:33:45.223537 [info ]: Starting dbt LSP server
+13:33:45.225038 [info ]: Connecting to LSP client on port 8000
+13:33:45.230048 [info ]: Successfully connected to LSP client
+13:33:45.230097 [info ]: Creating LSP service...
+13:33:45.549943 [info ]: Creating LSP server...
+13:33:45.549978 [info ]: Starting LSP server...
+13:33:45.721491 [info ]: Loading ~/.dbt/profiles.yml
+13:33:45.876826 [info ]: Started loading project
+13:33:45.878922 [info ]: Loading ~/.dbt/profiles.yml
+13:33:45.899322 [debug]:    Started loading packages
+13:33:45.907934 [debug]:     Loaded [  0.01s] packages
+13:33:45.926206 [info ]: Started parsing
+13:33:46.063676 [info ]: Finished loading project [  0.19s]
+13:33:46.163919 [debug]: Finished parsing models\customers.sql [  0.05s]
+13:33:46.174231 [info ]: Finished parsing [  0.25s]
+13:33:46.187446 [info ]: DOWNLOADING deferral manifest
+13:33:46.934828 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+13:33:46.937953 [info ]: Cached model count updated: 1 models (estimate)
+13:33:46.938004 [info ]: Cached model count updated: 1 models (accurate)
+13:33:46.945185 [info ]: Started scheduling
+13:33:46.954608 [info ]: Finished scheduling [  0.01s]
+13:33:46.955350 [debug]: Compilation - 1 nodes selected: {"model.jaffle_shop.customers"}
+13:33:46.955626 [info ]: Started scheduling
+13:33:46.956286 [info ]: Finished scheduling [  0.00s]
+13:33:46.976416 [info ]: DOWNLOADING deferral manifest
+13:33:47.739305 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+13:33:48.297983 [info ]: Started building task graph
+13:33:48.303590 [info ]: Finished building task graph [  0.01s]
+13:33:48.316636 [info ]: Started rendering (1 nodes)
+13:33:48.319933 [info ]: Started model dbt_dmwaniki.customers
+13:33:48.320786 [debug]: Started rendering model dbt_dmwaniki.customers
+13:33:48.343248 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+13:33:48.349671 [debug]: Finished rendering [  0.03s] model dbt_dmwaniki.customers [success]
+13:33:48.349760 [info ]: Finished rendering [  0.03s] (1 nodes, 0 skipped, 0 errors)
+13:33:48.350647 [info ]: Started analyzing (1 nodes)
+13:33:48.350714 [debug]: Started analyzing model dbt_dmwaniki.customers
+13:33:48.485648 [debug]: Finished analyzing [  0.13s] model dbt_dmwaniki.customers [success]
+13:33:48.485735 [info ]: Finished analyzing [  0.14s] (1 nodes, 0 skipped, 0 errors)
+13:33:48.485770 [info ]:  Succeeded [  0.16s] model dbt_dmwaniki.customers (view)
+13:33:48.500944 [info ]: Started scheduling
+13:33:48.501081 [info ]: Finished scheduling [  0.00s]
+13:33:48.502795 [info ]: Cached model count updated: 1 models (accurate)
+13:33:50.200267 [info ]: Started loading project
+13:33:50.202473 [info ]: Loading ~/.dbt/profiles.yml
+13:33:50.310965 [info ]: Cached model count updated: 1 models (estimate)
+13:33:50.311027 [info ]: Cached model count updated: 1 models (accurate)
+13:33:50.311083 [info ]: Started scheduling
+13:33:50.311182 [info ]: Finished scheduling [  0.00s]
+13:33:50.311213 [debug]: Compilation - 1 nodes selected: {"model.jaffle_shop.customers"}
+13:33:50.313548 [info ]: DOWNLOADING deferral manifest
+13:33:50.313687 [info ]: Finished loading project [  0.11s]
+13:33:51.244063 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+13:33:51.720655 [info ]: Started building task graph
+13:33:51.720756 [info ]: Finished building task graph [  0.00s]
+13:33:51.720926 [info ]: Started rendering (1 nodes)
+13:33:51.720947 [info ]: Started model dbt_dmwaniki.customers
+13:33:51.720963 [debug]: Started rendering model dbt_dmwaniki.customers
+13:33:51.756964 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+13:33:51.757162 [debug]: Finished rendering [  0.04s] model dbt_dmwaniki.customers [success]
+13:33:51.757221 [info ]: Finished rendering [  0.04s] (1 nodes, 0 skipped, 0 errors)
+13:33:51.757288 [info ]: Started analyzing (1 nodes)
+13:33:51.757317 [debug]: Started analyzing model dbt_dmwaniki.customers
+13:33:51.759355 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.customers [success]
+13:33:51.759451 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+13:33:51.759483 [info ]:  Succeeded [  0.04s] model dbt_dmwaniki.customers (view)
+13:33:51.769953 [info ]: Started scheduling
+13:33:51.770077 [info ]: Finished scheduling [  0.00s]
+13:33:51.772581 [info ]: Cached model count updated: 1 models (accurate)
+13:33:53.476363 [info ]: Started loading project
+13:33:53.478179 [info ]: Loading ~/.dbt/profiles.yml
+13:33:53.527417 [info ]: Cached model count updated: 1 models (estimate)
+13:33:53.527486 [info ]: Cached model count updated: 1 models (accurate)
+13:33:53.527535 [info ]: Started scheduling
+13:33:53.527627 [info ]: Finished scheduling [  0.00s]
+13:33:53.527667 [debug]: Compilation - 1 nodes selected: {"model.jaffle_shop.customers"}
+13:33:53.529707 [info ]: DOWNLOADING deferral manifest
+13:33:53.529859 [info ]: Finished loading project [  0.05s]
+13:33:54.294947 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+13:33:54.785108 [info ]: Started building task graph
+13:33:54.785219 [info ]: Finished building task graph [  0.00s]
+13:33:54.785472 [info ]: Started rendering (1 nodes)
+13:33:54.785528 [info ]: Started model dbt_dmwaniki.customers
+13:33:54.785574 [debug]: Started rendering model dbt_dmwaniki.customers
+13:33:54.786719 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+13:33:54.786925 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.customers [success]
+13:33:54.786975 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+13:33:54.787022 [info ]: Started analyzing (1 nodes)
+13:33:54.787044 [debug]: Started analyzing model dbt_dmwaniki.customers
+13:33:54.788532 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.customers [success]
+13:33:54.788607 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+13:33:54.788625 [info ]:  Succeeded [  0.00s] model dbt_dmwaniki.customers (view)
+13:33:54.794176 [info ]: Started scheduling
+13:33:54.794265 [info ]: Finished scheduling [  0.00s]
+13:33:54.796643 [info ]: Cached model count updated: 1 models (accurate)
+13:34:42.787200 [info ]: Started loading project
+13:34:42.788415 [info ]: Loading ~/.dbt/profiles.yml
+13:34:42.864133 [info ]: Finished loading project [  0.08s]
+13:34:42.864936 [info ]: Cached model count updated: 1 models (accurate)
+13:34:42.929319 [info ]: Started scheduling
+13:34:42.929800 [info ]: Finished scheduling [  0.00s]
+13:34:42.933104 [info ]: DOWNLOADING deferral manifest
+13:34:43.785088 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+13:34:44.322544 [info ]: Started building task graph
+13:34:44.323578 [info ]: Finished building task graph [  0.00s]
+13:34:44.324743 [info ]: Started rendering (1 nodes)
+13:34:44.324840 [info ]: Started model dbt_dmwaniki.customers
+13:34:44.325030 [debug]: Started rendering model dbt_dmwaniki.customers
+13:34:44.326248 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+13:34:44.326610 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.customers [success]
+13:34:44.326709 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+13:34:44.326758 [info ]: Started analyzing (1 nodes)
+13:34:44.326778 [debug]: Started analyzing model dbt_dmwaniki.customers
+13:34:44.328575 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.customers [success]
+13:34:44.328615 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+13:34:44.328642 [info ]: Started running (1 nodes)
+13:34:44.328655 [info ]: Started running model dbt_dmwaniki.customers
+13:34:46.774488 [debug]: Query executed on node unknown:
+
+  
+  with customers as (
+
+    select
+        id as customer_id,
+        first_name,
+        last_name
+
+    from raw.jaffle_shop.customers
+
+),
+
+orders as (
+
+    select
+        id as order_id,
+        user_id as customer_id,
+        order_date,
+        status
+
+    from raw.jaffle_shop.orders
+
+),
+
+customer_orders as (
+
+    select
+        customer_id,
+
+        min(order_date) as first_order_date,
+        max(order_date) as most_recent_order_date,
+        count(order_id) as number_of_orders
+
+    from orders
+
+    group by 1
+
+),
+
+
+final as (
+
+    select
+        customers.customer_id,
+        customers.first_name,
+        customers.last_name,
+        customer_orders.first_order_date,
+        customer_orders.most_recent_order_date,
+        coalesce(customer_orders.number_of_orders, 0) as number_of_orders
+
+    from customers
+
+    left join customer_orders using (customer_id)
+
+)
+
+select * from final
+  
+  limit 1000
+
+13:34:46.942551 [info ]: Query show_model_jaffle_shop_customers
+┌─────────────┬────────────┬───────────┬──────────────────┬────────────────────────┬──────────────────┐
+│ CUSTOMER_ID ┆ FIRST_NAME ┆ LAST_NAME ┆ FIRST_ORDER_DATE ┆ MOST_RECENT_ORDER_DATE ┆ NUMBER_OF_ORDERS │
+╞═════════════╪════════════╪═══════════╪══════════════════╪════════════════════════╪══════════════════╡
+│ 1           ┆ Michael    ┆ P.        ┆ 2018-01-01       ┆ 2018-02-10             ┆ 2                │
+│ 2           ┆ Shawn      ┆ M.        ┆ 2018-01-11       ┆ 2018-01-11             ┆ 1                │
+│ 3           ┆ Kathleen   ┆ P.        ┆ 2018-01-02       ┆ 2018-03-11             ┆ 3                │
+│ 4           ┆ Jimmy      ┆ C.        ┆                  ┆                        ┆ 0                │
+│ 5           ┆ Katherine  ┆ R.        ┆                  ┆                        ┆ 0                │
+│ 6           ┆ Sarah      ┆ R.        ┆ 2018-02-19       ┆ 2018-02-19             ┆ 1                │
+│ 7           ┆ Martin     ┆ M.        ┆ 2018-01-14       ┆ 2018-01-14             ┆ 1                │
+│ 8           ┆ Frank      ┆ R.        ┆ 2018-01-29       ┆ 2018-03-12             ┆ 2                │
+│ 9           ┆ Jennifer   ┆ F.        ┆ 2018-03-17       ┆ 2018-03-17             ┆ 1                │
+│ 10          ┆ Henry      ┆ W.        ┆                  ┆                        ┆ 0                │
+│ 11          ┆ Fred       ┆ S.        ┆ 2018-03-23       ┆ 2018-03-23             ┆ 1                │
+│ 12          ┆ Amy        ┆ D.        ┆ 2018-03-03       ┆ 2018-03-03             ┆ 1                │
+│ 13          ┆ Kathleen   ┆ M.        ┆ 2018-03-07       ┆ 2018-03-07             ┆ 1                │
+│ 14          ┆ Steve      ┆ F.        ┆                  ┆                        ┆ 0                │
+│ 15          ┆ Teresa     ┆ H.        ┆                  ┆                        ┆ 0                │
+│ 16          ┆ Amanda     ┆ H.        ┆ 2018-02-02       ┆ 2018-02-02             ┆ 1                │
+│ 17          ┆ Kimberly   ┆ R.        ┆                  ┆                        ┆ 0                │
+│ 18          ┆ Johnny     ┆ K.        ┆ 2018-02-27       ┆ 2018-02-27             ┆ 1                │
+│ 19          ┆ Virginia   ┆ F.        ┆ 2018-03-16       ┆ 2018-03-16             ┆ 1                │
+│ 20          ┆ Anna       ┆ A.        ┆ 2018-01-23       ┆ 2018-01-23             ┆ 1                │
+│ 21          ┆ Willie     ┆ H.        ┆ 2018-03-28       ┆ 2018-03-28             ┆ 1                │
+│ 22          ┆ Sean       ┆ H.        ┆ 2018-01-26       ┆ 2018-03-01             ┆ 3                │
+│ 23          ┆ Mildred    ┆ A.        ┆                  ┆                        ┆ 0                │
+│ 24          ┆ David      ┆ G.        ┆                  ┆                        ┆ 0                │
+│ 25          ┆ Victor     ┆ H.        ┆ 2018-01-17       ┆ 2018-03-20             ┆ 2                │
+│ 26          ┆ Aaron      ┆ R.        ┆ 2018-02-11       ┆ 2018-03-08             ┆ 2                │
+│ 27          ┆ Benjamin   ┆ B.        ┆ 2018-02-21       ┆ 2018-04-04             ┆ 2                │
+│ 28          ┆ Lisa       ┆ W.        ┆ 2018-02-04       ┆ 2018-02-04             ┆ 1                │
+│ 29          ┆ Benjamin   ┆ K.        ┆                  ┆                        ┆ 0                │
+│ 30          ┆ Christina  ┆ W.        ┆ 2018-03-02       ┆ 2018-03-14             ┆ 2                │
+│ 31          ┆ Jane       ┆ G.        ┆ 2018-02-17       ┆ 2018-02-17             ┆ 1                │
+│ 32          ┆ Thomas     ┆ O.        ┆ 2018-01-28       ┆ 2018-01-28             ┆ 1                │
+│ 33          ┆ Katherine  ┆ M.        ┆ 2018-02-13       ┆ 2018-02-13             ┆ 1                │
+│ 34          ┆ Jennifer   ┆ S.        ┆ 2018-02-26       ┆ 2018-02-26             ┆ 1                │
+│ 35          ┆ Sara       ┆ T.        ┆ 2018-02-21       ┆ 2018-03-21             ┆ 2                │
+│ 36          ┆ Harold     ┆ O.        ┆ 2018-03-10       ┆ 2018-03-10             ┆ 1                │
+│ 37          ┆ Shirley    ┆ J.        ┆                  ┆                        ┆ 0                │
+│ 38          ┆ Dennis     ┆ J.        ┆ 2018-02-06       ┆ 2018-02-06             ┆ 1                │
+│ 39          ┆ Louise     ┆ W.        ┆ 2018-01-18       ┆ 2018-01-18             ┆ 1                │
+│ 40          ┆ Maria      ┆ A.        ┆ 2018-01-17       ┆ 2018-01-17             ┆ 1                │
+│ 41          ┆ Gloria     ┆ C.        ┆ 2018-04-07       ┆ 2018-04-07             ┆ 1                │
+│ 42          ┆ Diana      ┆ S.        ┆ 2018-02-04       ┆ 2018-03-12             ┆ 2                │
+│ 43          ┆ Kelly      ┆ N.        ┆                  ┆                        ┆ 0                │
+│ 44          ┆ Jane       ┆ R.        ┆                  ┆                        ┆ 0                │
+│ 45          ┆ Scott      ┆ B.        ┆                  ┆                        ┆ 0                │
+│ 46          ┆ Norma      ┆ C.        ┆ 2018-03-24       ┆ 2018-03-27             ┆ 2                │
+│ 47          ┆ Marie      ┆ P.        ┆ 2018-03-26       ┆ 2018-03-31             ┆ 2                │
+│ 48          ┆ Lillian    ┆ C.        ┆                  ┆                        ┆ 0                │
+│ 49          ┆ Judy       ┆ N.        ┆                  ┆                        ┆ 0                │
+│ 50          ┆ Billy      ┆ L.        ┆ 2018-01-05       ┆ 2018-02-20             ┆ 2                │
+│ 51          ┆ Howard     ┆ R.        ┆ 2018-01-28       ┆ 2018-02-23             ┆ 3                │
+│ 52          ┆ Laura      ┆ F.        ┆ 2018-03-23       ┆ 2018-03-23             ┆ 1                │
+│ 53          ┆ Anne       ┆ B.        ┆ 2018-01-12       ┆ 2018-03-11             ┆ 2                │
+│ 54          ┆ Rose       ┆ M.        ┆ 2018-01-07       ┆ 2018-03-24             ┆ 5                │
+│ 55          ┆ Nicholas   ┆ R.        ┆                  ┆                        ┆ 0                │
+│ 56          ┆ Joshua     ┆ K.        ┆                  ┆                        ┆ 0                │
+│ 57          ┆ Paul       ┆ W.        ┆ 2018-01-31       ┆ 2018-03-05             ┆ 2                │
+│ 58          ┆ Kathryn    ┆ K.        ┆                  ┆                        ┆ 0                │
+│ 59          ┆ Adam       ┆ A.        ┆ 2018-01-15       ┆ 2018-01-15             ┆ 1                │
+│ 60          ┆ Norma      ┆ W.        ┆                  ┆                        ┆ 0                │
+│ 61          ┆ Timothy    ┆ R.        ┆                  ┆                        ┆ 0                │
+│ 62          ┆ Elizabeth  ┆ P.        ┆                  ┆                        ┆ 0                │
+│ 63          ┆ Edward     ┆ G.        ┆ 2018-03-03       ┆ 2018-04-03             ┆ 2                │
+│ 64          ┆ David      ┆ C.        ┆ 2018-01-05       ┆ 2018-01-20             ┆ 2                │
+│ 65          ┆ Brenda     ┆ W.        ┆                  ┆                        ┆ 0                │
+│ 66          ┆ Adam       ┆ W.        ┆ 2018-02-17       ┆ 2018-04-03             ┆ 3                │
+│ 67          ┆ Michael    ┆ H.        ┆                  ┆                        ┆ 0                │
+│ 68          ┆ Jesse      ┆ E.        ┆ 2018-03-26       ┆ 2018-03-26             ┆ 1                │
+│ 69          ┆ Janet      ┆ P.        ┆ 2018-02-02       ┆ 2018-03-18             ┆ 2                │
+│ 70          ┆ Helen      ┆ F.        ┆ 2018-03-06       ┆ 2018-03-26             ┆ 2                │
+│ 71          ┆ Gerald     ┆ C.        ┆ 2018-01-18       ┆ 2018-02-24             ┆ 3                │
+│ 72          ┆ Kathryn    ┆ O.        ┆                  ┆                        ┆ 0                │
+│ 73          ┆ Alan       ┆ B.        ┆                  ┆                        ┆ 0                │
+│ 74          ┆ Harry      ┆ A.        ┆                  ┆                        ┆ 0                │
+│ 75          ┆ Andrea     ┆ H.        ┆                  ┆                        ┆ 0                │
+│ 76          ┆ Barbara    ┆ W.        ┆ 2018-03-23       ┆ 2018-03-23             ┆ 1                │
+│ 77          ┆ Anne       ┆ W.        ┆                  ┆                        ┆ 0                │
+│ 78          ┆ Harry      ┆ H.        ┆                  ┆                        ┆ 0                │
+│ 79          ┆ Jack       ┆ R.        ┆ 2018-02-28       ┆ 2018-03-11             ┆ 2                │
+│ 80          ┆ Phillip    ┆ H.        ┆ 2018-02-08       ┆ 2018-02-08             ┆ 1                │
+│ 81          ┆ Shirley    ┆ H.        ┆                  ┆                        ┆ 0                │
+│ 82          ┆ Arthur     ┆ D.        ┆                  ┆                        ┆ 0                │
+│ 83          ┆ Virginia   ┆ R.        ┆                  ┆                        ┆ 0                │
+│ 84          ┆ Christina  ┆ R.        ┆ 2018-01-17       ┆ 2018-04-02             ┆ 2                │
+│ 85          ┆ Theresa    ┆ M.        ┆ 2018-02-10       ┆ 2018-04-09             ┆ 2                │
+│ 86          ┆ Jason      ┆ C.        ┆ 2018-01-24       ┆ 2018-01-24             ┆ 1                │
+│ 87          ┆ Phillip    ┆ B.        ┆                  ┆                        ┆ 0                │
+│ 88          ┆ Adam       ┆ T.        ┆ 2018-01-09       ┆ 2018-01-09             ┆ 1                │
+│ 89          ┆ Margaret   ┆ J.        ┆ 2018-04-07       ┆ 2018-04-07             ┆ 1                │
+│ 90          ┆ Paul       ┆ P.        ┆ 2018-03-23       ┆ 2018-04-06             ┆ 2                │
+│ 91          ┆ Todd       ┆ W.        ┆ 2018-03-27       ┆ 2018-03-27             ┆ 1                │
+│ 92          ┆ Willie     ┆ O.        ┆ 2018-02-16       ┆ 2018-02-16             ┆ 1                │
+│ 93          ┆ Frances    ┆ R.        ┆ 2018-03-01       ┆ 2018-03-01             ┆ 1                │
+│ 94          ┆ Gregory    ┆ H.        ┆ 2018-01-04       ┆ 2018-01-29             ┆ 2                │
+│ 95          ┆ Lisa       ┆ P.        ┆                  ┆                        ┆ 0                │
+│ 96          ┆ Jacqueline ┆ A.        ┆                  ┆                        ┆ 0                │
+│ 97          ┆ Shirley    ┆ D.        ┆                  ┆                        ┆ 0                │
+│ 98          ┆ Nicole     ┆ M.        ┆                  ┆                        ┆ 0                │
+│ 99          ┆ Mary       ┆ G.        ┆ 2018-01-14       ┆ 2018-02-14             ┆ 2                │
+│ 100         ┆ Jean       ┆ M.        ┆                  ┆                        ┆ 0                │
+└─────────────┴────────────┴───────────┴──────────────────┴────────────────────────┴──────────────────┘
+100 rows.
+13:34:46.942828 [info ]: Finished running [  2.61s] model dbt_dmwaniki.customers [success]
+13:34:46.942864 [info ]: Finished running [  2.61s] (1 nodes, 0 skipped, 0 errors)
+13:34:46.942882 [info ]:  Succeeded [  2.62s] model dbt_dmwaniki.customers (view)
+13:34:48.829443 [info ]: Started loading project
+13:34:48.833454 [info ]: Loading ~/.dbt/profiles.yml
+13:34:48.928900 [info ]: Cached model count updated: 1 models (estimate)
+13:34:48.928988 [info ]: Cached model count updated: 1 models (accurate)
+13:34:48.929051 [info ]: Started scheduling
+13:34:48.929172 [info ]: Finished scheduling [  0.00s]
+13:34:48.929252 [debug]: Compilation - 1 nodes selected: {"model.jaffle_shop.customers"}
+13:34:48.932753 [info ]: DOWNLOADING deferral manifest
+13:34:48.932955 [info ]: Finished loading project [  0.10s]
+13:34:49.734264 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+13:34:50.416173 [info ]: Started building task graph
+13:34:50.416255 [info ]: Finished building task graph [  0.00s]
+13:34:50.417247 [info ]: Started rendering (1 nodes)
+13:34:50.417328 [info ]: Started model dbt_dmwaniki.customers
+13:34:50.417378 [debug]: Started rendering model dbt_dmwaniki.customers
+13:34:50.419263 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+13:34:50.419988 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.customers [success]
+13:34:50.420165 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+13:34:50.420518 [info ]: Started analyzing (1 nodes)
+13:34:50.421393 [debug]: Started analyzing model dbt_dmwaniki.customers
+13:34:50.424888 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.customers [success]
+13:34:50.424989 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+13:34:50.425029 [info ]:  Succeeded [  0.01s] model dbt_dmwaniki.customers (view)
+13:34:50.432653 [info ]: Started scheduling
+13:34:50.432723 [info ]: Finished scheduling [  0.00s]
+13:34:50.435489 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-05-14T08:21:59.769246Z | b9db9e0d-eac8-490f-85e0-f3ef5f2aa999 ====================
+08:21:59.772104 [info ]: Starting dbt LSP server
+08:21:59.773326 [info ]: Connecting to LSP client on port 8000
+08:21:59.779964 [info ]: Successfully connected to LSP client
+08:21:59.780040 [info ]: Creating LSP service...
+08:21:59.949005 [info ]: Creating LSP server...
+08:21:59.949050 [info ]: Starting LSP server...
+08:22:00.289187 [info ]: Loading ~/.dbt/profiles.yml
+08:22:00.571696 [info ]: Started loading project
+08:22:00.575151 [info ]: Loading ~/.dbt/profiles.yml
+08:22:00.595303 [debug]:    Started loading packages
+08:22:00.606112 [debug]:     Loaded [  0.01s] packages
+08:22:00.624486 [info ]: Started parsing
+08:22:00.747464 [info ]: Finished loading project [  0.18s]
+08:22:00.817049 [debug]: Finished parsing models\customers.sql [  0.04s]
+08:22:00.828987 [info ]: Finished parsing [  0.20s]
+08:22:00.844855 [info ]: DOWNLOADING deferral manifest
+08:22:01.629429 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+08:22:01.631403 [info ]: Cached model count updated: 1 models (estimate)
+08:22:01.631439 [info ]: Cached model count updated: 1 models (accurate)
+08:22:01.636888 [info ]: Started scheduling
+08:22:01.645214 [info ]: Finished scheduling [  0.01s]
+08:22:01.645797 [debug]: Compilation - 1 nodes selected: {"model.jaffle_shop.customers"}
+08:22:01.646203 [info ]: Started scheduling
+08:22:01.646882 [info ]: Finished scheduling [  0.00s]
+08:22:01.665396 [info ]: DOWNLOADING deferral manifest
+08:22:02.579622 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+08:22:02.932814 [info ]: Started building task graph
+08:22:02.938337 [info ]: Finished building task graph [  0.01s]
+08:22:02.949559 [info ]: Started rendering (1 nodes)
+08:22:02.952706 [info ]: Started model dbt_dmwaniki.customers
+08:22:02.953415 [debug]: Started rendering model dbt_dmwaniki.customers
+08:22:02.967372 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+08:22:02.971869 [debug]: Finished rendering [  0.02s] model dbt_dmwaniki.customers [success]
+08:22:02.971932 [info ]: Finished rendering [  0.02s] (1 nodes, 0 skipped, 0 errors)
+08:22:02.972452 [info ]: Started analyzing (1 nodes)
+08:22:02.972487 [debug]: Started analyzing model dbt_dmwaniki.customers
+08:22:03.081189 [debug]: Finished analyzing [  0.11s] model dbt_dmwaniki.customers [success]
+08:22:03.081253 [info ]: Finished analyzing [  0.11s] (1 nodes, 0 skipped, 0 errors)
+08:22:03.081274 [info ]:  Succeeded [  0.13s] model dbt_dmwaniki.customers (view)
+08:22:03.094840 [info ]: Started scheduling
+08:22:03.095004 [info ]: Finished scheduling [  0.00s]
+08:22:03.097301 [info ]: Cached model count updated: 1 models (accurate)
+08:22:04.838587 [info ]: Started loading project
+08:22:04.843166 [info ]: Loading ~/.dbt/profiles.yml
+08:22:04.924865 [info ]: Cached model count updated: 1 models (estimate)
+08:22:04.924956 [info ]: Cached model count updated: 1 models (accurate)
+08:22:04.925048 [info ]: Started scheduling
+08:22:04.925167 [info ]: Finished scheduling [  0.00s]
+08:22:04.925245 [debug]: Compilation - 1 nodes selected: {"model.jaffle_shop.customers"}
+08:22:04.928144 [info ]: DOWNLOADING deferral manifest
+08:22:04.928638 [info ]: Finished loading project [  0.09s]
+08:22:05.722079 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+08:22:06.031589 [info ]: Started building task graph
+08:22:06.031649 [info ]: Finished building task graph [  0.00s]
+08:22:06.031794 [info ]: Started rendering (1 nodes)
+08:22:06.031819 [info ]: Started model dbt_dmwaniki.customers
+08:22:06.031837 [debug]: Started rendering model dbt_dmwaniki.customers
+08:22:06.032740 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+08:22:06.032876 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.customers [success]
+08:22:06.032927 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+08:22:06.032966 [info ]: Started analyzing (1 nodes)
+08:22:06.032995 [debug]: Started analyzing model dbt_dmwaniki.customers
+08:22:06.033957 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.customers [success]
+08:22:06.033987 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+08:22:06.033997 [info ]:  Succeeded [  0.00s] model dbt_dmwaniki.customers (view)
+08:22:06.038159 [info ]: Started scheduling
+08:22:06.038224 [info ]: Finished scheduling [  0.00s]
+08:22:06.039544 [info ]: Cached model count updated: 1 models (accurate)
+08:22:07.719679 [info ]: Started loading project
+08:22:07.720947 [info ]: Loading ~/.dbt/profiles.yml
+08:22:07.760264 [info ]: Cached model count updated: 1 models (estimate)
+08:22:07.760301 [info ]: Cached model count updated: 1 models (accurate)
+08:22:07.760334 [info ]: Started scheduling
+08:22:07.760403 [info ]: Finished scheduling [  0.00s]
+08:22:07.760427 [debug]: Compilation - 1 nodes selected: {"model.jaffle_shop.customers"}
+08:22:07.762694 [info ]: DOWNLOADING deferral manifest
+08:22:07.762828 [info ]: Finished loading project [  0.04s]
+08:22:08.544468 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+08:22:08.831061 [info ]: Started building task graph
+08:22:08.831150 [info ]: Finished building task graph [  0.00s]
+08:22:08.831327 [info ]: Started rendering (1 nodes)
+08:22:08.831354 [info ]: Started model dbt_dmwaniki.customers
+08:22:08.831373 [debug]: Started rendering model dbt_dmwaniki.customers
+08:22:08.832022 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+08:22:08.832163 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.customers [success]
+08:22:08.832193 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+08:22:08.832219 [info ]: Started analyzing (1 nodes)
+08:22:08.832233 [debug]: Started analyzing model dbt_dmwaniki.customers
+08:22:08.833518 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.customers [success]
+08:22:08.833556 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+08:22:08.833571 [info ]:  Succeeded [  0.00s] model dbt_dmwaniki.customers (view)
+08:22:08.840117 [info ]: Started scheduling
+08:22:08.840204 [info ]: Finished scheduling [  0.00s]
+08:22:08.842683 [info ]: Cached model count updated: 1 models (accurate)
+08:22:22.110492 [info ]: Started loading project
+08:22:22.111675 [info ]: Loading ~/.dbt/profiles.yml
+08:22:22.155339 [info ]: Finished loading project [  0.04s]
+08:22:22.155673 [info ]: Cached model count updated: 1 models (accurate)
+08:22:22.203495 [info ]: Started scheduling
+08:22:22.203633 [info ]: Finished scheduling [  0.00s]
+08:22:22.207333 [info ]: DOWNLOADING deferral manifest
+08:22:22.974609 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+08:22:23.246716 [info ]: Started building task graph
+08:22:23.247471 [info ]: Finished building task graph [  0.00s]
+08:22:23.249099 [info ]: Started rendering (1 nodes)
+08:22:23.249156 [info ]: Started model dbt_dmwaniki.customers
+08:22:23.249180 [debug]: Started rendering model dbt_dmwaniki.customers
+08:22:23.249997 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+08:22:23.250178 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.customers [success]
+08:22:23.250212 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+08:22:23.250240 [info ]: Started analyzing (1 nodes)
+08:22:23.250252 [debug]: Started analyzing model dbt_dmwaniki.customers
+08:22:23.251319 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.customers [success]
+08:22:23.251346 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+08:22:23.251369 [info ]: Started running (1 nodes)
+08:22:23.251381 [info ]: Started running model dbt_dmwaniki.customers
+08:22:24.079841 [debug]: Query executed on node unknown:
+
+  
+  with customers as (
+
+    select
+        id as customer_id,
+        first_name,
+        last_name
+
+    from raw.jaffle_shop.customers
+
+),
+
+orders as (
+
+    select
+        id as order_id,
+        user_id as customer_id,
+        order_date,
+        status
+
+    from raw.jaffle_shop.orders
+
+),
+
+customer_orders as (
+
+    select
+        customer_id,
+
+        min(order_date) as first_order_date,
+        max(order_date) as most_recent_order_date,
+        count(order_id) as number_of_orders
+
+    from orders
+
+    group by 1
+
+),
+
+
+final as (
+
+    select
+        customers.customer_id,
+        customers.first_name,
+        customers.last_name,
+        customer_orders.first_order_date,
+        customer_orders.most_recent_order_date,
+        coalesce(customer_orders.number_of_orders, 0) as number_of_orders
+
+    from customers
+
+    left join customer_orders using (customer_id)
+
+)
+
+select * from final
+  
+  limit 1000
+
+08:22:24.224304 [info ]: Query show_model_jaffle_shop_customers
+┌─────────────┬────────────┬───────────┬──────────────────┬────────────────────────┬──────────────────┐
+│ CUSTOMER_ID ┆ FIRST_NAME ┆ LAST_NAME ┆ FIRST_ORDER_DATE ┆ MOST_RECENT_ORDER_DATE ┆ NUMBER_OF_ORDERS │
+╞═════════════╪════════════╪═══════════╪══════════════════╪════════════════════════╪══════════════════╡
+│ 1           ┆ Michael    ┆ P.        ┆ 2018-01-01       ┆ 2018-02-10             ┆ 2                │
+│ 2           ┆ Shawn      ┆ M.        ┆ 2018-01-11       ┆ 2018-01-11             ┆ 1                │
+│ 3           ┆ Kathleen   ┆ P.        ┆ 2018-01-02       ┆ 2018-03-11             ┆ 3                │
+│ 4           ┆ Jimmy      ┆ C.        ┆                  ┆                        ┆ 0                │
+│ 5           ┆ Katherine  ┆ R.        ┆                  ┆                        ┆ 0                │
+│ 6           ┆ Sarah      ┆ R.        ┆ 2018-02-19       ┆ 2018-02-19             ┆ 1                │
+│ 7           ┆ Martin     ┆ M.        ┆ 2018-01-14       ┆ 2018-01-14             ┆ 1                │
+│ 8           ┆ Frank      ┆ R.        ┆ 2018-01-29       ┆ 2018-03-12             ┆ 2                │
+│ 9           ┆ Jennifer   ┆ F.        ┆ 2018-03-17       ┆ 2018-03-17             ┆ 1                │
+│ 10          ┆ Henry      ┆ W.        ┆                  ┆                        ┆ 0                │
+│ 11          ┆ Fred       ┆ S.        ┆ 2018-03-23       ┆ 2018-03-23             ┆ 1                │
+│ 12          ┆ Amy        ┆ D.        ┆ 2018-03-03       ┆ 2018-03-03             ┆ 1                │
+│ 13          ┆ Kathleen   ┆ M.        ┆ 2018-03-07       ┆ 2018-03-07             ┆ 1                │
+│ 14          ┆ Steve      ┆ F.        ┆                  ┆                        ┆ 0                │
+│ 15          ┆ Teresa     ┆ H.        ┆                  ┆                        ┆ 0                │
+│ 16          ┆ Amanda     ┆ H.        ┆ 2018-02-02       ┆ 2018-02-02             ┆ 1                │
+│ 17          ┆ Kimberly   ┆ R.        ┆                  ┆                        ┆ 0                │
+│ 18          ┆ Johnny     ┆ K.        ┆ 2018-02-27       ┆ 2018-02-27             ┆ 1                │
+│ 19          ┆ Virginia   ┆ F.        ┆ 2018-03-16       ┆ 2018-03-16             ┆ 1                │
+│ 20          ┆ Anna       ┆ A.        ┆ 2018-01-23       ┆ 2018-01-23             ┆ 1                │
+│ 21          ┆ Willie     ┆ H.        ┆ 2018-03-28       ┆ 2018-03-28             ┆ 1                │
+│ 22          ┆ Sean       ┆ H.        ┆ 2018-01-26       ┆ 2018-03-01             ┆ 3                │
+│ 23          ┆ Mildred    ┆ A.        ┆                  ┆                        ┆ 0                │
+│ 24          ┆ David      ┆ G.        ┆                  ┆                        ┆ 0                │
+│ 25          ┆ Victor     ┆ H.        ┆ 2018-01-17       ┆ 2018-03-20             ┆ 2                │
+│ 26          ┆ Aaron      ┆ R.        ┆ 2018-02-11       ┆ 2018-03-08             ┆ 2                │
+│ 27          ┆ Benjamin   ┆ B.        ┆ 2018-02-21       ┆ 2018-04-04             ┆ 2                │
+│ 28          ┆ Lisa       ┆ W.        ┆ 2018-02-04       ┆ 2018-02-04             ┆ 1                │
+│ 29          ┆ Benjamin   ┆ K.        ┆                  ┆                        ┆ 0                │
+│ 30          ┆ Christina  ┆ W.        ┆ 2018-03-02       ┆ 2018-03-14             ┆ 2                │
+│ 31          ┆ Jane       ┆ G.        ┆ 2018-02-17       ┆ 2018-02-17             ┆ 1                │
+│ 32          ┆ Thomas     ┆ O.        ┆ 2018-01-28       ┆ 2018-01-28             ┆ 1                │
+│ 33          ┆ Katherine  ┆ M.        ┆ 2018-02-13       ┆ 2018-02-13             ┆ 1                │
+│ 34          ┆ Jennifer   ┆ S.        ┆ 2018-02-26       ┆ 2018-02-26             ┆ 1                │
+│ 35          ┆ Sara       ┆ T.        ┆ 2018-02-21       ┆ 2018-03-21             ┆ 2                │
+│ 36          ┆ Harold     ┆ O.        ┆ 2018-03-10       ┆ 2018-03-10             ┆ 1                │
+│ 37          ┆ Shirley    ┆ J.        ┆                  ┆                        ┆ 0                │
+│ 38          ┆ Dennis     ┆ J.        ┆ 2018-02-06       ┆ 2018-02-06             ┆ 1                │
+│ 39          ┆ Louise     ┆ W.        ┆ 2018-01-18       ┆ 2018-01-18             ┆ 1                │
+│ 40          ┆ Maria      ┆ A.        ┆ 2018-01-17       ┆ 2018-01-17             ┆ 1                │
+│ 41          ┆ Gloria     ┆ C.        ┆ 2018-04-07       ┆ 2018-04-07             ┆ 1                │
+│ 42          ┆ Diana      ┆ S.        ┆ 2018-02-04       ┆ 2018-03-12             ┆ 2                │
+│ 43          ┆ Kelly      ┆ N.        ┆                  ┆                        ┆ 0                │
+│ 44          ┆ Jane       ┆ R.        ┆                  ┆                        ┆ 0                │
+│ 45          ┆ Scott      ┆ B.        ┆                  ┆                        ┆ 0                │
+│ 46          ┆ Norma      ┆ C.        ┆ 2018-03-24       ┆ 2018-03-27             ┆ 2                │
+│ 47          ┆ Marie      ┆ P.        ┆ 2018-03-26       ┆ 2018-03-31             ┆ 2                │
+│ 48          ┆ Lillian    ┆ C.        ┆                  ┆                        ┆ 0                │
+│ 49          ┆ Judy       ┆ N.        ┆                  ┆                        ┆ 0                │
+│ 50          ┆ Billy      ┆ L.        ┆ 2018-01-05       ┆ 2018-02-20             ┆ 2                │
+│ 51          ┆ Howard     ┆ R.        ┆ 2018-01-28       ┆ 2018-02-23             ┆ 3                │
+│ 52          ┆ Laura      ┆ F.        ┆ 2018-03-23       ┆ 2018-03-23             ┆ 1                │
+│ 53          ┆ Anne       ┆ B.        ┆ 2018-01-12       ┆ 2018-03-11             ┆ 2                │
+│ 54          ┆ Rose       ┆ M.        ┆ 2018-01-07       ┆ 2018-03-24             ┆ 5                │
+│ 55          ┆ Nicholas   ┆ R.        ┆                  ┆                        ┆ 0                │
+│ 56          ┆ Joshua     ┆ K.        ┆                  ┆                        ┆ 0                │
+│ 57          ┆ Paul       ┆ W.        ┆ 2018-01-31       ┆ 2018-03-05             ┆ 2                │
+│ 58          ┆ Kathryn    ┆ K.        ┆                  ┆                        ┆ 0                │
+│ 59          ┆ Adam       ┆ A.        ┆ 2018-01-15       ┆ 2018-01-15             ┆ 1                │
+│ 60          ┆ Norma      ┆ W.        ┆                  ┆                        ┆ 0                │
+│ 61          ┆ Timothy    ┆ R.        ┆                  ┆                        ┆ 0                │
+│ 62          ┆ Elizabeth  ┆ P.        ┆                  ┆                        ┆ 0                │
+│ 63          ┆ Edward     ┆ G.        ┆ 2018-03-03       ┆ 2018-04-03             ┆ 2                │
+│ 64          ┆ David      ┆ C.        ┆ 2018-01-05       ┆ 2018-01-20             ┆ 2                │
+│ 65          ┆ Brenda     ┆ W.        ┆                  ┆                        ┆ 0                │
+│ 66          ┆ Adam       ┆ W.        ┆ 2018-02-17       ┆ 2018-04-03             ┆ 3                │
+│ 67          ┆ Michael    ┆ H.        ┆                  ┆                        ┆ 0                │
+│ 68          ┆ Jesse      ┆ E.        ┆ 2018-03-26       ┆ 2018-03-26             ┆ 1                │
+│ 69          ┆ Janet      ┆ P.        ┆ 2018-02-02       ┆ 2018-03-18             ┆ 2                │
+│ 70          ┆ Helen      ┆ F.        ┆ 2018-03-06       ┆ 2018-03-26             ┆ 2                │
+│ 71          ┆ Gerald     ┆ C.        ┆ 2018-01-18       ┆ 2018-02-24             ┆ 3                │
+│ 72          ┆ Kathryn    ┆ O.        ┆                  ┆                        ┆ 0                │
+│ 73          ┆ Alan       ┆ B.        ┆                  ┆                        ┆ 0                │
+│ 74          ┆ Harry      ┆ A.        ┆                  ┆                        ┆ 0                │
+│ 75          ┆ Andrea     ┆ H.        ┆                  ┆                        ┆ 0                │
+│ 76          ┆ Barbara    ┆ W.        ┆ 2018-03-23       ┆ 2018-03-23             ┆ 1                │
+│ 77          ┆ Anne       ┆ W.        ┆                  ┆                        ┆ 0                │
+│ 78          ┆ Harry      ┆ H.        ┆                  ┆                        ┆ 0                │
+│ 79          ┆ Jack       ┆ R.        ┆ 2018-02-28       ┆ 2018-03-11             ┆ 2                │
+│ 80          ┆ Phillip    ┆ H.        ┆ 2018-02-08       ┆ 2018-02-08             ┆ 1                │
+│ 81          ┆ Shirley    ┆ H.        ┆                  ┆                        ┆ 0                │
+│ 82          ┆ Arthur     ┆ D.        ┆                  ┆                        ┆ 0                │
+│ 83          ┆ Virginia   ┆ R.        ┆                  ┆                        ┆ 0                │
+│ 84          ┆ Christina  ┆ R.        ┆ 2018-01-17       ┆ 2018-04-02             ┆ 2                │
+│ 85          ┆ Theresa    ┆ M.        ┆ 2018-02-10       ┆ 2018-04-09             ┆ 2                │
+│ 86          ┆ Jason      ┆ C.        ┆ 2018-01-24       ┆ 2018-01-24             ┆ 1                │
+│ 87          ┆ Phillip    ┆ B.        ┆                  ┆                        ┆ 0                │
+│ 88          ┆ Adam       ┆ T.        ┆ 2018-01-09       ┆ 2018-01-09             ┆ 1                │
+│ 89          ┆ Margaret   ┆ J.        ┆ 2018-04-07       ┆ 2018-04-07             ┆ 1                │
+│ 90          ┆ Paul       ┆ P.        ┆ 2018-03-23       ┆ 2018-04-06             ┆ 2                │
+│ 91          ┆ Todd       ┆ W.        ┆ 2018-03-27       ┆ 2018-03-27             ┆ 1                │
+│ 92          ┆ Willie     ┆ O.        ┆ 2018-02-16       ┆ 2018-02-16             ┆ 1                │
+│ 93          ┆ Frances    ┆ R.        ┆ 2018-03-01       ┆ 2018-03-01             ┆ 1                │
+│ 94          ┆ Gregory    ┆ H.        ┆ 2018-01-04       ┆ 2018-01-29             ┆ 2                │
+│ 95          ┆ Lisa       ┆ P.        ┆                  ┆                        ┆ 0                │
+│ 96          ┆ Jacqueline ┆ A.        ┆                  ┆                        ┆ 0                │
+│ 97          ┆ Shirley    ┆ D.        ┆                  ┆                        ┆ 0                │
+│ 98          ┆ Nicole     ┆ M.        ┆                  ┆                        ┆ 0                │
+│ 99          ┆ Mary       ┆ G.        ┆ 2018-01-14       ┆ 2018-02-14             ┆ 2                │
+│ 100         ┆ Jean       ┆ M.        ┆                  ┆                        ┆ 0                │
+└─────────────┴────────────┴───────────┴──────────────────┴────────────────────────┴──────────────────┘
+100 rows.
+08:22:24.224560 [info ]: Finished running [  0.97s] model dbt_dmwaniki.customers [success]
+08:22:24.224592 [info ]: Finished running [  0.97s] (1 nodes, 0 skipped, 0 errors)
+08:22:24.224607 [info ]:  Succeeded [  0.97s] model dbt_dmwaniki.customers (view)
+08:22:25.887695 [info ]: Started loading project
+08:22:25.889392 [info ]: Loading ~/.dbt/profiles.yml
+08:22:25.940738 [info ]: Cached model count updated: 1 models (estimate)
+08:22:25.940785 [info ]: Cached model count updated: 1 models (accurate)
+08:22:25.940830 [info ]: Started scheduling
+08:22:25.940911 [info ]: Finished scheduling [  0.00s]
+08:22:25.940947 [debug]: Compilation - 1 nodes selected: {"model.jaffle_shop.customers"}
+08:22:25.942493 [info ]: DOWNLOADING deferral manifest
+08:22:25.942686 [info ]: Finished loading project [  0.05s]
+08:22:26.721022 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+08:22:27.055338 [info ]: Started building task graph
+08:22:27.055422 [info ]: Finished building task graph [  0.00s]
+08:22:27.055644 [info ]: Started rendering (1 nodes)
+08:22:27.055699 [info ]: Started model dbt_dmwaniki.customers
+08:22:27.055731 [debug]: Started rendering model dbt_dmwaniki.customers
+08:22:27.056580 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+08:22:27.056751 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.customers [success]
+08:22:27.056792 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+08:22:27.056821 [info ]: Started analyzing (1 nodes)
+08:22:27.056836 [debug]: Started analyzing model dbt_dmwaniki.customers
+08:22:27.057917 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.customers [success]
+08:22:27.058025 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+08:22:27.058051 [info ]:  Succeeded [  0.00s] model dbt_dmwaniki.customers (view)
+08:22:27.065222 [info ]: Started scheduling
+08:22:27.065306 [info ]: Finished scheduling [  0.00s]
+08:22:27.069429 [info ]: Cached model count updated: 1 models (accurate)
+03:10:00.708435 [info ]: Started loading project
+03:10:00.768535 [info ]: Loading ~/.dbt/profiles.yml
+03:10:00.893754 [info ]: Started loading project
+03:10:00.896069 [info ]: Loading ~/.dbt/profiles.yml
+03:10:00.899617 [info ]: Finished loading project [  0.19s]
+03:10:00.918385 [debug]:    Started loading packages
+03:10:00.925758 [debug]:     Loaded [  0.01s] packages
+03:10:00.931173 [info ]: Started parsing
+03:10:01.089929 [info ]: Finished loading project [  0.20s]
+03:10:01.164540 [debug]: Finished parsing models\customers.sql [  0.05s]
+03:10:01.172656 [debug]: Finished parsing models\stg_jaffle_shop_customers.sql [  0.01s]
+03:10:01.182046 [info ]: Finished parsing [  0.25s]
+03:10:01.192743 [info ]: DOWNLOADING deferral manifest
+03:10:02.473109 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:10:02.474356 [info ]: Cached model count updated: 2 models (estimate)
+03:10:02.475057 [info ]: Cached model count updated: 2 models (accurate)
+03:10:02.476354 [info ]: Started scheduling
+03:10:02.477165 [info ]: Finished scheduling [  0.00s]
+03:10:02.478199 [debug]: Compilation - 0 nodes selected: {}
+03:10:02.479052 [warn ]: dbt1092: The selection criterion '' does not match any enabled nodes
+03:10:02.479117 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+03:10:02.479170 [info ]: Started scheduling
+03:10:02.480409 [info ]: Finished scheduling [  0.00s]
+03:10:02.485159 [info ]: DOWNLOADING deferral manifest
+03:10:03.219801 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:10:03.694814 [info ]: Started building task graph
+03:10:03.696132 [info ]: Finished building task graph [  0.00s]
+03:10:03.712411 [info ]: Started scheduling
+03:10:03.712529 [info ]: Finished scheduling [  0.00s]
+03:10:03.758670 [info ]: Cached model count updated: 2 models (accurate)
+03:10:05.454877 [info ]: Started loading project
+03:10:05.457776 [info ]: Loading ~/.dbt/profiles.yml
+03:10:05.519933 [info ]: Cached model count updated: 2 models (estimate)
+03:10:05.519994 [info ]: Cached model count updated: 2 models (accurate)
+03:10:05.520041 [info ]: Started scheduling
+03:10:05.520131 [info ]: Finished scheduling [  0.00s]
+03:10:05.520160 [debug]: Compilation - 1 nodes selected: {"model.jaffle_shop.customers"}
+03:10:05.525342 [info ]: DOWNLOADING deferral manifest
+03:10:05.525489 [info ]: Finished loading project [  0.07s]
+03:10:06.294242 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:10:06.734000 [info ]: Started building task graph
+03:10:06.734199 [info ]: Finished building task graph [  0.00s]
+03:10:06.735929 [info ]: Started rendering (1 nodes)
+03:10:06.736526 [info ]: Started model dbt_dmwaniki.customers
+03:10:06.736635 [debug]: Started rendering model dbt_dmwaniki.customers
+03:10:06.742779 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+03:10:06.744157 [debug]: Finished rendering [  0.01s] model dbt_dmwaniki.customers [success]
+03:10:06.744211 [info ]: Finished rendering [  0.01s] (1 nodes, 0 skipped, 0 errors)
+03:10:06.744547 [info ]: Started analyzing (1 nodes)
+03:10:06.744586 [debug]: Started analyzing model dbt_dmwaniki.customers
+03:10:06.790095 [debug]: Finished analyzing [  0.05s] model dbt_dmwaniki.customers [success]
+03:10:06.790179 [info ]: Finished analyzing [  0.05s] (1 nodes, 0 skipped, 0 errors)
+03:10:06.790213 [info ]:  Succeeded [  0.05s] model dbt_dmwaniki.customers (view)
+03:10:06.797235 [info ]: Started scheduling
+03:10:06.797303 [info ]: Finished scheduling [  0.00s]
+03:10:06.799750 [info ]: Cached model count updated: 2 models (accurate)
+03:10:46.285526 [info ]: Started loading project
+03:10:46.287409 [info ]: Loading ~/.dbt/profiles.yml
+03:10:46.296553 [info ]: Started loading project
+03:10:46.298028 [info ]: Loading ~/.dbt/profiles.yml
+03:10:46.298260 [info ]: Finished loading project [  0.01s]
+03:10:46.306276 [debug]:    Started loading packages
+03:10:46.311861 [debug]:     Loaded [  0.01s] packages
+03:10:46.316641 [info ]: Started parsing
+03:10:46.380841 [info ]: Finished loading project [  0.08s]
+03:10:46.386733 [debug]: Finished parsing models\customers.sql [  0.00s]
+03:10:46.388042 [debug]: Finished parsing models\stg_jaffle_shop_customers.sql [  0.00s]
+03:10:46.393228 [debug]: Finished parsing models\stg_jaffle_shop_orders.sql [  0.01s]
+03:10:46.397255 [info ]: Finished parsing [  0.08s]
+03:10:46.406752 [info ]: DOWNLOADING deferral manifest
+03:10:47.137703 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:10:47.138688 [info ]: Cached model count updated: 3 models (estimate)
+03:10:47.138746 [info ]: Cached model count updated: 3 models (accurate)
+03:10:47.138836 [info ]: Started scheduling
+03:10:47.138956 [info ]: Finished scheduling [  0.00s]
+03:10:47.139343 [debug]: Compilation - 0 nodes selected: {}
+03:10:47.139411 [warn ]: dbt1092: The selection criterion '' does not match any enabled nodes
+03:10:47.139436 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+03:10:47.139520 [info ]: Started scheduling
+03:10:47.139638 [info ]: Finished scheduling [  0.00s]
+03:10:47.141261 [info ]: DOWNLOADING deferral manifest
+03:10:47.914616 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:10:48.238389 [info ]: Started building task graph
+03:10:48.238483 [info ]: Finished building task graph [  0.00s]
+03:10:48.244126 [info ]: Started scheduling
+03:10:48.244254 [info ]: Finished scheduling [  0.00s]
+03:10:48.248714 [info ]: Cached model count updated: 3 models (accurate)
+03:10:48.914564 [info ]: Started loading project
+03:10:48.916581 [info ]: Loading ~/.dbt/profiles.yml
+03:10:48.980924 [info ]: Cached model count updated: 3 models (estimate)
+03:10:48.980962 [info ]: Cached model count updated: 3 models (accurate)
+03:10:48.981919 [info ]: Started scheduling
+03:10:48.984370 [info ]: Finished scheduling [  0.00s]
+03:10:48.984442 [debug]: Compilation - 0 nodes selected: {}
+03:10:48.984928 [warn ]: dbt1092: The selection criterion '+fqn:model.jaffle_shop.stg_jaffle_shop_orders' does not match any enabled nodes
+03:10:48.984983 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+03:10:48.986907 [info ]: DOWNLOADING deferral manifest
+03:10:48.987142 [info ]: Finished loading project [  0.07s]
+03:10:49.720257 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:10:50.110038 [info ]: Started building task graph
+03:10:50.110124 [info ]: Finished building task graph [  0.00s]
+03:10:50.116347 [info ]: Started scheduling
+03:10:50.116435 [info ]: Finished scheduling [  0.00s]
+03:10:50.117821 [info ]: Cached model count updated: 3 models (accurate)
+03:10:51.758543 [info ]: Started loading project
+03:10:51.759445 [info ]: Loading ~/.dbt/profiles.yml
+03:10:51.812506 [info ]: Cached model count updated: 3 models (estimate)
+03:10:51.812566 [info ]: Cached model count updated: 3 models (accurate)
+03:10:51.812623 [info ]: Started scheduling
+03:10:51.812725 [info ]: Finished scheduling [  0.00s]
+03:10:51.812752 [debug]: Compilation - 0 nodes selected: {}
+03:10:51.812781 [warn ]: dbt1092: The selection criterion '+fqn:model.jaffle_shop.stg_jaffle_shop_orders+' does not match any enabled nodes
+03:10:51.812801 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+03:10:51.814808 [info ]: DOWNLOADING deferral manifest
+03:10:51.815008 [info ]: Finished loading project [  0.06s]
+03:10:52.561871 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:10:53.004806 [info ]: Started building task graph
+03:10:53.004882 [info ]: Finished building task graph [  0.00s]
+03:10:53.010045 [info ]: Started scheduling
+03:10:53.010175 [info ]: Finished scheduling [  0.00s]
+03:10:53.012739 [info ]: Cached model count updated: 3 models (accurate)
+03:10:54.790665 [info ]: Started loading project
+03:10:54.793169 [info ]: Loading ~/.dbt/profiles.yml
+03:10:54.879481 [info ]: Cached model count updated: 3 models (estimate)
+03:10:54.879544 [info ]: Cached model count updated: 3 models (accurate)
+03:10:54.879609 [info ]: Started scheduling
+03:10:54.879713 [info ]: Finished scheduling [  0.00s]
+03:10:54.879763 [debug]: Compilation - 1 nodes selected: {"model.jaffle_shop.customers"}
+03:10:54.882953 [info ]: DOWNLOADING deferral manifest
+03:10:54.883191 [info ]: Finished loading project [  0.09s]
+03:10:55.611364 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:10:55.955386 [info ]: Started building task graph
+03:10:55.955517 [info ]: Finished building task graph [  0.00s]
+03:10:55.955888 [info ]: Started rendering (1 nodes)
+03:10:55.955948 [info ]: Started model dbt_dmwaniki.customers
+03:10:55.955991 [debug]: Started rendering model dbt_dmwaniki.customers
+03:10:55.960206 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+03:10:55.960530 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.customers [success]
+03:10:55.960578 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+03:10:55.960619 [info ]: Started analyzing (1 nodes)
+03:10:55.960634 [debug]: Started analyzing model dbt_dmwaniki.customers
+03:10:55.962354 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.customers [success]
+03:10:55.962400 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+03:10:55.962418 [info ]:  Succeeded [  0.01s] model dbt_dmwaniki.customers (view)
+03:10:55.968323 [info ]: Started scheduling
+03:10:55.968409 [info ]: Finished scheduling [  0.00s]
+03:10:55.970573 [info ]: Cached model count updated: 3 models (accurate)
+03:10:58.131770 [info ]: Started loading project
+03:10:58.132708 [info ]: Loading ~/.dbt/profiles.yml
+03:10:58.193773 [info ]: Cached model count updated: 3 models (estimate)
+03:10:58.193835 [info ]: Cached model count updated: 3 models (accurate)
+03:10:58.193920 [info ]: Started scheduling
+03:10:58.194039 [info ]: Finished scheduling [  0.00s]
+03:10:58.194091 [debug]: Compilation - 0 nodes selected: {}
+03:10:58.194132 [warn ]: dbt1092: The selection criterion '+fqn:model.jaffle_shop.stg_jaffle_shop_orders' does not match any enabled nodes
+03:10:58.194153 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+03:10:58.196040 [info ]: DOWNLOADING deferral manifest
+03:10:58.196242 [info ]: Finished loading project [  0.06s]
+03:10:58.925437 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:10:59.236547 [info ]: Started building task graph
+03:10:59.236617 [info ]: Finished building task graph [  0.00s]
+03:10:59.242263 [info ]: Started scheduling
+03:10:59.242327 [info ]: Finished scheduling [  0.00s]
+03:10:59.243548 [info ]: Cached model count updated: 3 models (accurate)
+03:11:00.945674 [info ]: Started loading project
+03:11:00.947039 [info ]: Loading ~/.dbt/profiles.yml
+03:11:00.992359 [info ]: Cached model count updated: 3 models (estimate)
+03:11:00.992402 [info ]: Cached model count updated: 3 models (accurate)
+03:11:00.992452 [info ]: Started scheduling
+03:11:00.992551 [info ]: Finished scheduling [  0.00s]
+03:11:00.992591 [debug]: Compilation - 0 nodes selected: {}
+03:11:00.992623 [warn ]: dbt1092: The selection criterion '+fqn:model.jaffle_shop.stg_jaffle_shop_orders+' does not match any enabled nodes
+03:11:00.992641 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+03:11:00.994252 [info ]: DOWNLOADING deferral manifest
+03:11:00.994496 [info ]: Finished loading project [  0.05s]
+03:11:01.861882 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:11:02.157097 [info ]: Started building task graph
+03:11:02.157143 [info ]: Finished building task graph [  0.00s]
+03:11:02.160724 [info ]: Started scheduling
+03:11:02.160779 [info ]: Finished scheduling [  0.00s]
+03:11:02.162156 [info ]: Cached model count updated: 3 models (accurate)
+03:11:03.971066 [info ]: Started loading project
+03:11:03.976492 [info ]: Loading ~/.dbt/profiles.yml
+03:11:04.054382 [info ]: Cached model count updated: 3 models (estimate)
+03:11:04.054448 [info ]: Cached model count updated: 3 models (accurate)
+03:11:04.054496 [info ]: Started scheduling
+03:11:04.054577 [info ]: Finished scheduling [  0.00s]
+03:11:04.054617 [debug]: Compilation - 1 nodes selected: {"model.jaffle_shop.customers"}
+03:11:04.057068 [info ]: DOWNLOADING deferral manifest
+03:11:04.057449 [info ]: Finished loading project [  0.09s]
+03:11:04.854942 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:11:05.435500 [info ]: Started building task graph
+03:11:05.435633 [info ]: Finished building task graph [  0.00s]
+03:11:05.435940 [info ]: Started rendering (1 nodes)
+03:11:05.436005 [info ]: Started model dbt_dmwaniki.customers
+03:11:05.436035 [debug]: Started rendering model dbt_dmwaniki.customers
+03:11:05.439303 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+03:11:05.439741 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.customers [success]
+03:11:05.439797 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+03:11:05.439847 [info ]: Started analyzing (1 nodes)
+03:11:05.439869 [debug]: Started analyzing model dbt_dmwaniki.customers
+03:11:05.442255 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.customers [success]
+03:11:05.442343 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+03:11:05.442374 [info ]:  Succeeded [  0.01s] model dbt_dmwaniki.customers (view)
+03:11:05.454099 [info ]: Started scheduling
+03:11:05.454222 [info ]: Finished scheduling [  0.00s]
+03:11:05.459242 [info ]: Cached model count updated: 3 models (accurate)
+03:12:25.644468 [info ]: Cached model count updated: 3 models (accurate)
+03:12:25.645398 [info ]: Waiting for lease on 'target' directory
+03:12:26.215819 [info ]: Started loading project
+03:12:26.217405 [info ]: Loading ~/.dbt/profiles.yml
+03:12:26.243593 [info ]: Started parsing
+03:12:26.301222 [info ]: Finished loading project [  0.09s]
+03:12:26.330680 [debug]: Finished parsing models\customers.sql [  0.03s]
+03:12:26.359650 [debug]: Finished parsing models\stg_jaffle_shop_customers.sql [  0.03s]
+03:12:26.390725 [debug]: Finished parsing models\stg_jaffle_shop_orders.sql [  0.03s]
+03:12:26.392891 [info ]: Finished parsing [  0.15s]
+03:12:26.404846 [info ]: DOWNLOADING deferral manifest
+03:12:27.193882 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:12:27.199517 [info ]: Cached model count updated: 3 models (estimate)
+03:12:27.199566 [info ]: Cached model count updated: 3 models (accurate)
+03:12:27.199633 [info ]: Started scheduling
+03:12:27.200258 [info ]: Finished scheduling [  0.00s]
+03:12:27.200322 [debug]: Compilation - 3 nodes selected: {"model.jaffle_shop.customers", "model.jaffle_shop.stg_jaffle_shop_customers", "model.jaffle_shop.stg_jaffle_shop_orders"}
+03:12:27.202157 [info ]: DOWNLOADING deferral manifest
+03:12:27.940135 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:12:28.305625 [info ]: Started building task graph
+03:12:28.308171 [info ]: Finished building task graph [  0.00s]
+03:12:28.308927 [info ]: Started rendering (3 nodes)
+03:12:28.308979 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_orders
+03:12:28.309003 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_orders
+03:12:28.309052 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_customers
+03:12:28.309071 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_customers
+03:12:28.309090 [info ]: Started model dbt_dmwaniki.customers
+03:12:28.309109 [debug]: Started rendering model dbt_dmwaniki.customers
+03:12:28.312798 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_orders at target\.lsp\compiled\jaffle_shop\models\stg_jaffle_shop_orders.sql
+03:12:28.312992 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:12:28.313043 [info ]: Started analyzing (3 nodes)
+03:12:28.313064 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_orders
+03:12:28.313452 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+03:12:28.313612 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_customers at target\.lsp\compiled\jaffle_shop\models\stg_jaffle_shop_customers.sql
+03:12:28.313608 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.customers [success]
+03:12:28.313675 [debug]: Started analyzing model dbt_dmwaniki.customers
+03:12:28.313721 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:12:28.313740 [info ]: Finished rendering [  0.00s] (3 nodes, 0 skipped, 0 errors)
+03:12:28.313754 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_customers
+03:12:28.322167 [warn ]: dbt0101: mismatched input ')' expecting one of 'SELECT', 'TABLE', 'WITH', '('
+  --> models\customers.sql:5:1 (target\.lsp\compiled\models\customers.sql:5:1)
+03:12:28.322532 [info ]:  Succeeded [  0.01s] model dbt_dmwaniki.customers (view)
+03:12:28.322567 [debug]: Finished analyzing [  0.01s] model dbt_dmwaniki.customers [success]
+03:12:28.322585 [debug]: Finished analyzing [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:12:28.322605 [info ]:  Succeeded [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_customers (view)
+03:12:28.322632 [debug]: Finished analyzing [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:12:28.322643 [info ]: Finished analyzing [  0.01s] (3 nodes, 0 skipped, 0 errors)
+03:12:28.322650 [info ]:  Succeeded [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_orders (view)
+03:12:28.327832 [info ]: Started scheduling
+03:12:28.327991 [info ]: Finished scheduling [  0.00s]
+03:12:28.330782 [info ]: Cached model count updated: 3 models (accurate)
+03:12:30.043400 [info ]: Started loading project
+03:12:30.045112 [info ]: Loading ~/.dbt/profiles.yml
+03:12:30.105430 [info ]: Cached model count updated: 3 models (estimate)
+03:12:30.105471 [info ]: Cached model count updated: 3 models (accurate)
+03:12:30.105508 [info ]: Started scheduling
+03:12:30.105587 [info ]: Finished scheduling [  0.00s]
+03:12:30.105616 [debug]: Compilation - 3 nodes selected: {"model.jaffle_shop.customers", "model.jaffle_shop.stg_jaffle_shop_customers", "model.jaffle_shop.stg_jaffle_shop_orders"}
+03:12:30.107221 [info ]: DOWNLOADING deferral manifest
+03:12:30.107361 [info ]: Finished loading project [  0.06s]
+03:12:30.837486 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:12:31.135328 [info ]: Started building task graph
+03:12:31.135414 [info ]: Finished building task graph [  0.00s]
+03:12:31.135577 [info ]: Started rendering (3 nodes)
+03:12:31.135604 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_orders
+03:12:31.135619 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_orders
+03:12:31.135649 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_customers
+03:12:31.135657 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_customers
+03:12:31.135668 [info ]: Started model dbt_dmwaniki.customers
+03:12:31.135674 [debug]: Started rendering model dbt_dmwaniki.customers
+03:12:31.136276 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+03:12:31.136381 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.customers [success]
+03:12:31.136436 [info ]: Started analyzing (3 nodes)
+03:12:31.136453 [debug]: Started analyzing model dbt_dmwaniki.customers
+03:12:31.136468 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_customers at target\.lsp\compiled\jaffle_shop\models\stg_jaffle_shop_customers.sql
+03:12:31.136709 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:12:31.136753 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_customers
+03:12:31.137136 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:12:31.137141 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_orders at target\.lsp\compiled\jaffle_shop\models\stg_jaffle_shop_orders.sql
+03:12:31.137175 [info ]:  Succeeded [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers (view)
+03:12:31.137212 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:12:31.137224 [info ]: Finished rendering [  0.00s] (3 nodes, 0 skipped, 0 errors)
+03:12:31.137245 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_orders
+03:12:31.137440 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:12:31.137464 [info ]:  Succeeded [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders (view)
+03:12:31.137963 [warn ]: dbt0101: mismatched input ')' expecting one of 'SELECT', 'TABLE', 'WITH', '('
+  --> models\customers.sql:5:1 (target\.lsp\compiled\models\customers.sql:5:1)
+03:12:31.138079 [info ]:  Succeeded [  0.00s] model dbt_dmwaniki.customers (view)
+03:12:31.138119 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.customers [success]
+03:12:31.138149 [info ]: Finished analyzing [  0.00s] (3 nodes, 0 skipped, 0 errors)
+03:12:31.142332 [info ]: Started scheduling
+03:12:31.142393 [info ]: Finished scheduling [  0.00s]
+03:12:31.144612 [info ]: Cached model count updated: 3 models (accurate)
+03:14:35.457725 [info ]: Started loading project
+03:14:35.459944 [info ]: Loading ~/.dbt/profiles.yml
+03:14:35.473138 [info ]: Started parsing
+03:14:35.526781 [info ]: Finished loading project [  0.07s]
+03:14:35.569140 [debug]: Finished parsing models\customers.sql [  0.04s]
+03:14:35.572420 [info ]: Finished parsing [  0.10s]
+03:14:35.585531 [info ]: DOWNLOADING deferral manifest
+03:14:36.381278 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:14:36.382778 [info ]: Cached model count updated: 3 models (estimate)
+03:14:36.382852 [info ]: Cached model count updated: 3 models (accurate)
+03:14:36.382955 [info ]: Started scheduling
+03:14:36.387468 [info ]: Finished scheduling [  0.00s]
+03:14:36.387554 [debug]: Compilation - 3 nodes selected: {"model.jaffle_shop.customers", "model.jaffle_shop.stg_jaffle_shop_customers", "model.jaffle_shop.stg_jaffle_shop_orders"}
+03:14:36.389101 [info ]: DOWNLOADING deferral manifest
+03:14:37.124613 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:14:37.597680 [info ]: Started building task graph
+03:14:37.597810 [info ]: Finished building task graph [  0.00s]
+03:14:37.598681 [info ]: Started rendering (3 nodes)
+03:14:37.598729 [info ]: Started model dbt_dmwaniki.customers
+03:14:37.598752 [debug]: Started rendering model dbt_dmwaniki.customers
+03:14:37.598792 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_orders
+03:14:37.598806 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_orders
+03:14:37.598826 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_customers
+03:14:37.598842 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_customers
+03:14:37.599961 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_orders at target\.lsp\compiled\jaffle_shop\models\stg_jaffle_shop_orders.sql
+03:14:37.600024 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_customers at target\.lsp\compiled\jaffle_shop\models\stg_jaffle_shop_customers.sql
+03:14:37.600125 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:14:37.600180 [info ]: Started analyzing (3 nodes)
+03:14:37.600199 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_orders
+03:14:37.600232 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:14:37.600255 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_customers
+03:14:37.602239 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:14:37.602294 [info ]:  Succeeded [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers (view)
+03:14:37.602336 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:14:37.602349 [info ]:  Succeeded [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders (view)
+03:14:37.605549 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+03:14:37.605751 [debug]: Finished rendering [  0.01s] model dbt_dmwaniki.customers [success]
+03:14:37.605794 [info ]: Finished rendering [  0.01s] (3 nodes, 0 skipped, 0 errors)
+03:14:37.605832 [debug]: Started analyzing model dbt_dmwaniki.customers
+03:14:37.616164 [debug]: Finished analyzing [  0.01s] model dbt_dmwaniki.customers [success]
+03:14:37.616228 [info ]: Finished analyzing [  0.02s] (3 nodes, 0 skipped, 0 errors)
+03:14:37.616249 [info ]:  Succeeded [  0.02s] model dbt_dmwaniki.customers (view)
+03:14:37.623411 [info ]: Started scheduling
+03:14:37.623514 [info ]: Finished scheduling [  0.00s]
+03:14:37.625238 [info ]: Cached model count updated: 3 models (accurate)
+03:14:39.322852 [info ]: Started loading project
+03:14:39.325203 [info ]: Loading ~/.dbt/profiles.yml
+03:14:39.381278 [info ]: Cached model count updated: 3 models (estimate)
+03:14:39.381367 [info ]: Cached model count updated: 3 models (accurate)
+03:14:39.381435 [info ]: Started scheduling
+03:14:39.381599 [info ]: Finished scheduling [  0.00s]
+03:14:39.381648 [debug]: Compilation - 3 nodes selected: {"model.jaffle_shop.customers", "model.jaffle_shop.stg_jaffle_shop_customers", "model.jaffle_shop.stg_jaffle_shop_orders"}
+03:14:39.383381 [info ]: DOWNLOADING deferral manifest
+03:14:39.383607 [info ]: Finished loading project [  0.06s]
+03:14:40.136536 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:14:40.527563 [info ]: Started building task graph
+03:14:40.527708 [info ]: Finished building task graph [  0.00s]
+03:14:40.528016 [info ]: Started rendering (3 nodes)
+03:14:40.528068 [info ]: Started model dbt_dmwaniki.customers
+03:14:40.528091 [debug]: Started rendering model dbt_dmwaniki.customers
+03:14:40.528142 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_orders
+03:14:40.528168 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_orders
+03:14:40.528202 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_customers
+03:14:40.528220 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_customers
+03:14:40.529032 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_orders at target\.lsp\compiled\jaffle_shop\models\stg_jaffle_shop_orders.sql
+03:14:40.529109 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_customers at target\.lsp\compiled\jaffle_shop\models\stg_jaffle_shop_customers.sql
+03:14:40.529192 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:14:40.529271 [info ]: Started analyzing (3 nodes)
+03:14:40.529298 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_orders
+03:14:40.529357 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:14:40.529379 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_customers
+03:14:40.529839 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:14:40.529892 [info ]:  Succeeded [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders (view)
+03:14:40.529941 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:14:40.529962 [info ]:  Succeeded [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers (view)
+03:14:40.534209 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+03:14:40.534356 [debug]: Finished rendering [  0.01s] model dbt_dmwaniki.customers [success]
+03:14:40.534395 [info ]: Finished rendering [  0.01s] (3 nodes, 0 skipped, 0 errors)
+03:14:40.534425 [debug]: Started analyzing model dbt_dmwaniki.customers
+03:14:40.535643 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.customers [success]
+03:14:40.535679 [info ]: Finished analyzing [  0.01s] (3 nodes, 0 skipped, 0 errors)
+03:14:40.535691 [info ]:  Succeeded [  0.01s] model dbt_dmwaniki.customers (view)
+03:14:40.541283 [info ]: Started scheduling
+03:14:40.541395 [info ]: Finished scheduling [  0.00s]
+03:14:40.543763 [info ]: Cached model count updated: 3 models (accurate)
+03:14:42.222723 [info ]: Started loading project
+03:14:42.224952 [info ]: Loading ~/.dbt/profiles.yml
+03:14:42.278779 [info ]: Cached model count updated: 3 models (estimate)
+03:14:42.278824 [info ]: Cached model count updated: 3 models (accurate)
+03:14:42.278855 [info ]: Started scheduling
+03:14:42.278928 [info ]: Finished scheduling [  0.00s]
+03:14:42.278949 [debug]: Compilation - 3 nodes selected: {"model.jaffle_shop.customers", "model.jaffle_shop.stg_jaffle_shop_customers", "model.jaffle_shop.stg_jaffle_shop_orders"}
+03:14:42.280019 [info ]: DOWNLOADING deferral manifest
+03:14:42.280097 [info ]: Finished loading project [  0.06s]
+03:14:43.013775 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:14:43.407635 [info ]: Started building task graph
+03:14:43.407771 [info ]: Finished building task graph [  0.00s]
+03:14:43.408030 [info ]: Started rendering (3 nodes)
+03:14:43.408079 [info ]: Started model dbt_dmwaniki.customers
+03:14:43.408098 [debug]: Started rendering model dbt_dmwaniki.customers
+03:14:43.408131 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_orders
+03:14:43.408140 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_orders
+03:14:43.408157 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_customers
+03:14:43.408171 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_customers
+03:14:43.408781 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_customers at target\.lsp\compiled\jaffle_shop\models\stg_jaffle_shop_customers.sql
+03:14:43.408782 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+03:14:43.408785 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_orders at target\.lsp\compiled\jaffle_shop\models\stg_jaffle_shop_orders.sql
+03:14:43.408888 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:14:43.408933 [info ]: Started analyzing (3 nodes)
+03:14:43.408945 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_customers
+03:14:43.408973 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:14:43.408997 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_orders
+03:14:43.409027 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.customers [success]
+03:14:43.409040 [info ]: Finished rendering [  0.00s] (3 nodes, 0 skipped, 0 errors)
+03:14:43.409054 [debug]: Started analyzing model dbt_dmwaniki.customers
+03:14:43.409316 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:14:43.409351 [info ]:  Succeeded [-------] model dbt_dmwaniki.stg_jaffle_shop_customers (view)
+03:14:43.409382 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:14:43.409394 [info ]:  Succeeded [-------] model dbt_dmwaniki.stg_jaffle_shop_orders (view)
+03:14:43.409791 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.customers [success]
+03:14:43.409821 [info ]: Finished analyzing [  0.00s] (3 nodes, 0 skipped, 0 errors)
+03:14:43.409835 [info ]:  Succeeded [-------] model dbt_dmwaniki.customers (view)
+03:14:43.415271 [info ]: Started scheduling
+03:14:43.415360 [info ]: Finished scheduling [  0.00s]
+03:14:43.419303 [info ]: Cached model count updated: 3 models (accurate)
+03:25:00.043774 [info ]: Started loading project
+03:25:00.252697 [info ]: Loading ~/.dbt/profiles.yml
+03:25:00.914657 [info ]: Finished loading project [  0.87s]
+03:25:00.921299 [info ]: Cached model count updated: 3 models (accurate)
+03:25:02.647723 [info ]: Started loading project
+03:25:02.653470 [info ]: Loading ~/.dbt/profiles.yml
+03:25:03.023933 [info ]: Cached model count updated: 3 models (estimate)
+03:25:03.024015 [info ]: Cached model count updated: 3 models (accurate)
+03:25:03.032302 [info ]: Started scheduling
+03:25:03.041072 [info ]: Finished scheduling [  0.01s]
+03:25:03.041201 [debug]: Compilation - 3 nodes selected: {"model.jaffle_shop.customers", "model.jaffle_shop.stg_jaffle_shop_customers", "model.jaffle_shop.stg_jaffle_shop_orders"}
+03:25:03.062919 [info ]: DOWNLOADING deferral manifest
+03:25:03.063483 [info ]: Finished loading project [  0.42s]
+03:25:05.318122 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:25:05.901652 [info ]: Started building task graph
+03:25:05.901943 [info ]: Finished building task graph [  0.00s]
+03:25:05.910494 [info ]: Started rendering (3 nodes)
+03:25:05.910586 [info ]: Started model dbt_dmwaniki.customers
+03:25:05.910632 [debug]: Started rendering model dbt_dmwaniki.customers
+03:25:05.910719 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_orders
+03:25:05.910753 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_orders
+03:25:05.910787 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_customers
+03:25:05.910883 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_customers
+03:25:05.912801 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+03:25:05.917407 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_customers at target\.lsp\compiled\jaffle_shop\models\stg_jaffle_shop_customers.sql
+03:25:05.917487 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_orders at target\.lsp\compiled\jaffle_shop\models\stg_jaffle_shop_orders.sql
+03:25:05.917645 [debug]: Finished rendering [  0.01s] model dbt_dmwaniki.customers [success]
+03:25:05.917755 [info ]: Started analyzing (3 nodes)
+03:25:05.917805 [debug]: Started analyzing model dbt_dmwaniki.customers
+03:25:05.917867 [debug]: Finished rendering [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:25:05.917910 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_customers
+03:25:05.917971 [debug]: Finished rendering [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:25:05.918004 [info ]: Finished rendering [  0.01s] (3 nodes, 0 skipped, 0 errors)
+03:25:05.918039 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_orders
+03:25:05.926295 [debug]: Finished analyzing [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:25:05.926390 [info ]:  Succeeded [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_orders (view)
+03:25:05.926461 [debug]: Finished analyzing [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:25:05.926479 [info ]:  Succeeded [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_customers (view)
+03:25:05.931420 [debug]: Finished analyzing [  0.01s] model dbt_dmwaniki.customers [success]
+03:25:05.931470 [info ]: Finished analyzing [  0.01s] (3 nodes, 0 skipped, 0 errors)
+03:25:05.931490 [info ]:  Succeeded [  0.02s] model dbt_dmwaniki.customers (view)
+03:25:05.950656 [info ]: Started scheduling
+03:25:05.953178 [info ]: Finished scheduling [  0.00s]
+03:25:05.959685 [info ]: Cached model count updated: 3 models (accurate)
+03:25:09.841894 [info ]: Started loading project
+03:25:09.855069 [info ]: Loading ~/.dbt/profiles.yml
+03:25:09.869962 [info ]: Started loading project
+03:25:09.872528 [info ]: Loading ~/.dbt/profiles.yml
+03:25:09.872673 [info ]: Finished loading project [  0.03s]
+03:25:09.892815 [debug]:    Started loading packages
+03:25:09.902672 [debug]:     Loaded [  0.01s] packages
+03:25:09.923187 [info ]: Started parsing
+03:25:10.031758 [info ]: Finished loading project [  0.16s]
+03:25:10.042838 [debug]: Finished parsing models\customers.sql [  0.01s]
+03:25:10.043878 [debug]: Finished parsing models\staging\stg_jaffle_shop_customers.sql [  0.00s]
+03:25:10.053128 [debug]: Finished parsing models\stg_jaffle_shop_orders.sql [  0.01s]
+03:25:10.060829 [info ]: Finished parsing [  0.14s]
+03:25:10.069231 [info ]: DOWNLOADING deferral manifest
+03:25:10.828570 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:25:10.830406 [info ]: Cached model count updated: 3 models (estimate)
+03:25:10.830468 [info ]: Cached model count updated: 3 models (accurate)
+03:25:10.830537 [info ]: Started scheduling
+03:25:10.830713 [info ]: Finished scheduling [  0.00s]
+03:25:10.830761 [debug]: Compilation - 0 nodes selected: {}
+03:25:10.831817 [warn ]: dbt1092: The selection criterion '' does not match any enabled nodes
+03:25:10.831911 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+03:25:10.831950 [info ]: Started scheduling
+03:25:10.832561 [info ]: Finished scheduling [  0.00s]
+03:25:10.843969 [info ]: DOWNLOADING deferral manifest
+03:25:11.836432 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:25:12.356627 [info ]: Started building task graph
+03:25:12.356683 [info ]: Finished building task graph [  0.00s]
+03:25:12.364389 [info ]: Started scheduling
+03:25:12.364535 [info ]: Finished scheduling [  0.00s]
+03:25:12.385060 [info ]: Cached model count updated: 3 models (accurate)
+03:25:14.139050 [info ]: Started loading project
+03:25:14.140884 [info ]: Loading ~/.dbt/profiles.yml
+03:25:14.208034 [info ]: Cached model count updated: 3 models (estimate)
+03:25:14.208105 [info ]: Cached model count updated: 3 models (accurate)
+03:25:14.208164 [info ]: Started scheduling
+03:25:14.208304 [info ]: Finished scheduling [  0.00s]
+03:25:14.208356 [debug]: Compilation - 3 nodes selected: {"model.jaffle_shop.customers", "model.jaffle_shop.stg_jaffle_shop_customers", "model.jaffle_shop.stg_jaffle_shop_orders"}
+03:25:14.211450 [info ]: DOWNLOADING deferral manifest
+03:25:14.211567 [info ]: Finished loading project [  0.07s]
+03:25:14.946166 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:25:15.449740 [info ]: Started building task graph
+03:25:15.449917 [info ]: Finished building task graph [  0.00s]
+03:25:15.450359 [info ]: Started rendering (3 nodes)
+03:25:15.450499 [info ]: Started model dbt_dmwaniki.customers
+03:25:15.450545 [debug]: Started rendering model dbt_dmwaniki.customers
+03:25:15.450615 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_orders
+03:25:15.450641 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_orders
+03:25:15.450669 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_customers
+03:25:15.450686 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_customers
+03:25:15.455901 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_customers at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_customers.sql
+03:25:15.456022 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+03:25:15.456238 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_orders at target\.lsp\compiled\jaffle_shop\models\stg_jaffle_shop_orders.sql
+03:25:15.456345 [debug]: Finished rendering [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:25:15.456438 [info ]: Started analyzing (3 nodes)
+03:25:15.456479 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_customers
+03:25:15.456554 [debug]: Finished rendering [  0.01s] model dbt_dmwaniki.customers [success]
+03:25:15.456582 [debug]: Started analyzing model dbt_dmwaniki.customers
+03:25:15.456628 [debug]: Finished rendering [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:25:15.456668 [info ]: Finished rendering [  0.01s] (3 nodes, 0 skipped, 0 errors)
+03:25:15.456690 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_orders
+03:25:15.456991 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:25:15.457041 [info ]:  Succeeded [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_customers (view)
+03:25:15.457723 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.customers [success]
+03:25:15.457755 [info ]:  Succeeded [  0.01s] model dbt_dmwaniki.customers (view)
+03:25:15.459691 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:25:15.460994 [info ]: Finished analyzing [  0.00s] (3 nodes, 0 skipped, 0 errors)
+03:25:15.461154 [info ]:  Succeeded [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_orders (view)
+03:25:15.471152 [info ]: Started scheduling
+03:25:15.471259 [info ]: Finished scheduling [  0.00s]
+03:25:15.474433 [info ]: Cached model count updated: 3 models (accurate)
+03:25:23.113989 [info ]: Started loading project
+03:25:23.115297 [info ]: Loading ~/.dbt/profiles.yml
+03:25:23.128744 [info ]: Started loading project
+03:25:23.130839 [info ]: Loading ~/.dbt/profiles.yml
+03:25:23.131393 [info ]: Finished loading project [  0.02s]
+03:25:23.142238 [debug]:    Started loading packages
+03:25:23.150067 [debug]:     Loaded [  0.01s] packages
+03:25:23.153469 [info ]: Started parsing
+03:25:23.234926 [info ]: Finished loading project [  0.11s]
+03:25:23.239997 [debug]: Finished parsing models\customers.sql [  0.00s]
+03:25:23.242283 [debug]: Finished parsing models\staging\stg_jaffle_shop_customers.sql [  0.00s]
+03:25:23.248593 [debug]: Finished parsing models\staging\stg_jaffle_shop_orders.sql [  0.01s]
+03:25:23.251355 [info ]: Finished parsing [  0.10s]
+03:25:23.259502 [info ]: DOWNLOADING deferral manifest
+03:25:24.009857 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:25:24.014918 [info ]: Cached model count updated: 3 models (estimate)
+03:25:24.015027 [info ]: Cached model count updated: 3 models (accurate)
+03:25:24.015132 [info ]: Started scheduling
+03:25:24.015252 [info ]: Finished scheduling [  0.00s]
+03:25:24.016120 [debug]: Compilation - 0 nodes selected: {}
+03:25:24.016185 [warn ]: dbt1092: The selection criterion '' does not match any enabled nodes
+03:25:24.016237 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+03:25:24.017615 [info ]: Started scheduling
+03:25:24.017801 [info ]: Finished scheduling [  0.00s]
+03:25:24.027781 [info ]: DOWNLOADING deferral manifest
+03:25:24.828537 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:25:25.850779 [info ]: Started building task graph
+03:25:25.850900 [info ]: Finished building task graph [  0.00s]
+03:25:25.864240 [info ]: Started scheduling
+03:25:25.864409 [info ]: Finished scheduling [  0.00s]
+03:25:25.878139 [info ]: Cached model count updated: 3 models (accurate)
+03:25:27.617011 [info ]: Started loading project
+03:25:27.624184 [info ]: Loading ~/.dbt/profiles.yml
+03:25:27.732265 [info ]: Cached model count updated: 3 models (estimate)
+03:25:27.732362 [info ]: Cached model count updated: 3 models (accurate)
+03:25:27.732436 [info ]: Started scheduling
+03:25:27.732700 [info ]: Finished scheduling [  0.00s]
+03:25:27.732768 [debug]: Compilation - 3 nodes selected: {"model.jaffle_shop.customers", "model.jaffle_shop.stg_jaffle_shop_customers", "model.jaffle_shop.stg_jaffle_shop_orders"}
+03:25:27.737376 [info ]: DOWNLOADING deferral manifest
+03:25:27.738135 [info ]: Finished loading project [  0.12s]
+03:25:28.515767 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:25:29.504087 [info ]: Started building task graph
+03:25:29.504875 [info ]: Finished building task graph [  0.00s]
+03:25:29.505786 [info ]: Started rendering (3 nodes)
+03:25:29.505900 [info ]: Started model dbt_dmwaniki.customers
+03:25:29.505955 [debug]: Started rendering model dbt_dmwaniki.customers
+03:25:29.506110 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_orders
+03:25:29.506159 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_orders
+03:25:29.508711 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_customers
+03:25:29.508830 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_customers
+03:25:29.529170 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+03:25:29.533444 [debug]: Finished rendering [  0.03s] model dbt_dmwaniki.customers [success]
+03:25:29.533581 [info ]: Started analyzing (3 nodes)
+03:25:29.533621 [debug]: Started analyzing model dbt_dmwaniki.customers
+03:25:29.547171 [debug]: Finished analyzing [  0.01s] model dbt_dmwaniki.customers [success]
+03:25:29.547931 [info ]:  Succeeded [  0.04s] model dbt_dmwaniki.customers (view)
+03:25:29.548351 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_orders at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_orders.sql
+03:25:29.548893 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_customers at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_customers.sql
+03:25:29.555551 [debug]: Finished rendering [  0.05s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:25:29.557092 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_customers
+03:25:29.558237 [debug]: Finished rendering [  0.05s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:25:29.558361 [info ]: Finished rendering [  0.05s] (3 nodes, 0 skipped, 0 errors)
+03:25:29.559479 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_orders
+03:25:29.559845 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:25:29.559928 [info ]:  Succeeded [  0.05s] model dbt_dmwaniki.stg_jaffle_shop_customers (view)
+03:25:29.560876 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:25:29.560977 [info ]: Finished analyzing [  0.03s] (3 nodes, 0 skipped, 0 errors)
+03:25:29.561021 [info ]:  Succeeded [  0.05s] model dbt_dmwaniki.stg_jaffle_shop_orders (view)
+03:25:29.577704 [info ]: Started scheduling
+03:25:29.577909 [info ]: Finished scheduling [  0.00s]
+03:25:29.583147 [info ]: Cached model count updated: 3 models (accurate)
+03:25:38.574903 [info ]: Started loading project
+03:25:38.578128 [info ]: Loading ~/.dbt/profiles.yml
+03:25:38.704050 [info ]: Finished loading project [  0.13s]
+03:25:38.705292 [info ]: Cached model count updated: 3 models (accurate)
+03:25:40.455306 [info ]: Started loading project
+03:25:40.459729 [info ]: Loading ~/.dbt/profiles.yml
+03:25:40.585564 [info ]: Cached model count updated: 3 models (estimate)
+03:25:40.585625 [info ]: Cached model count updated: 3 models (accurate)
+03:25:40.585676 [info ]: Started scheduling
+03:25:40.585792 [info ]: Finished scheduling [  0.00s]
+03:25:40.585823 [debug]: Compilation - 3 nodes selected: {"model.jaffle_shop.customers", "model.jaffle_shop.stg_jaffle_shop_customers", "model.jaffle_shop.stg_jaffle_shop_orders"}
+03:25:40.589261 [info ]: DOWNLOADING deferral manifest
+03:25:40.589597 [info ]: Finished loading project [  0.13s]
+03:25:41.351936 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:25:42.454838 [info ]: Started building task graph
+03:25:42.455088 [info ]: Finished building task graph [  0.00s]
+03:25:42.455709 [info ]: Started rendering (3 nodes)
+03:25:42.455805 [info ]: Started model dbt_dmwaniki.customers
+03:25:42.455848 [debug]: Started rendering model dbt_dmwaniki.customers
+03:25:42.455933 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_orders
+03:25:42.455970 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_orders
+03:25:42.456015 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_customers
+03:25:42.456040 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_customers
+03:25:42.458537 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\customers.sql
+03:25:42.460142 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.customers [success]
+03:25:42.460270 [info ]: Started analyzing (3 nodes)
+03:25:42.460335 [debug]: Started analyzing model dbt_dmwaniki.customers
+03:25:42.464443 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_orders at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_orders.sql
+03:25:42.466437 [debug]: Finished rendering [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:25:42.466744 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_orders
+03:25:42.468760 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:25:42.468814 [info ]:  Succeeded [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_orders (view)
+03:25:42.469414 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_customers at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_customers.sql
+03:25:42.470837 [debug]: Finished analyzing [  0.01s] model dbt_dmwaniki.customers [success]
+03:25:42.470892 [info ]:  Succeeded [  0.01s] model dbt_dmwaniki.customers (view)
+03:25:42.471657 [debug]: Finished rendering [  0.02s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:25:42.471716 [info ]: Finished rendering [  0.02s] (3 nodes, 0 skipped, 0 errors)
+03:25:42.471890 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_customers
+03:25:42.473457 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:25:42.473574 [info ]: Finished analyzing [  0.01s] (3 nodes, 0 skipped, 0 errors)
+03:25:42.473613 [info ]:  Succeeded [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_customers (view)
+03:25:42.491412 [info ]: Started scheduling
+03:25:42.491519 [info ]: Finished scheduling [  0.00s]
+03:25:42.502834 [info ]: Cached model count updated: 3 models (accurate)
+03:25:48.299538 [info ]: Started loading project
+03:25:48.305976 [info ]: Loading ~/.dbt/profiles.yml
+03:25:48.316868 [info ]: Started loading project
+03:25:48.318642 [info ]: Loading ~/.dbt/profiles.yml
+03:25:48.318730 [info ]: Finished loading project [  0.02s]
+03:25:48.328454 [debug]:    Started loading packages
+03:25:48.337460 [debug]:     Loaded [  0.01s] packages
+03:25:48.339657 [info ]: Started parsing
+03:25:48.437012 [info ]: Finished loading project [  0.12s]
+03:25:48.445645 [debug]: Finished parsing models\marts\customers.sql [  0.00s]
+03:25:48.447047 [debug]: Finished parsing models\staging\stg_jaffle_shop_customers.sql [  0.00s]
+03:25:48.453837 [debug]: Finished parsing models\staging\stg_jaffle_shop_orders.sql [  0.01s]
+03:25:48.455148 [info ]: Finished parsing [  0.12s]
+03:25:48.463131 [info ]: DOWNLOADING deferral manifest
+03:26:04.279318 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:26:04.281812 [info ]: Cached model count updated: 3 models (estimate)
+03:26:04.281915 [info ]: Cached model count updated: 3 models (accurate)
+03:26:04.281964 [info ]: Started scheduling
+03:26:04.282065 [info ]: Finished scheduling [  0.00s]
+03:26:04.282116 [debug]: Compilation - 0 nodes selected: {}
+03:26:04.282149 [warn ]: dbt1092: The selection criterion '' does not match any enabled nodes
+03:26:04.282169 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+03:26:04.282186 [info ]: Started scheduling
+03:26:04.282338 [info ]: Finished scheduling [  0.00s]
+03:26:04.285948 [info ]: DOWNLOADING deferral manifest
+03:26:05.062787 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:26:05.617435 [info ]: Started building task graph
+03:26:05.617544 [info ]: Finished building task graph [  0.00s]
+03:26:05.625017 [info ]: Started scheduling
+03:26:05.625141 [info ]: Finished scheduling [  0.00s]
+03:26:05.634065 [info ]: Cached model count updated: 3 models (accurate)
+03:26:07.350673 [info ]: Started loading project
+03:26:07.351847 [info ]: Loading ~/.dbt/profiles.yml
+03:26:07.420570 [info ]: Cached model count updated: 3 models (estimate)
+03:26:07.420612 [info ]: Cached model count updated: 3 models (accurate)
+03:26:07.420657 [info ]: Started scheduling
+03:26:07.420742 [info ]: Finished scheduling [  0.00s]
+03:26:07.420770 [debug]: Compilation - 3 nodes selected: {"model.jaffle_shop.customers", "model.jaffle_shop.stg_jaffle_shop_customers", "model.jaffle_shop.stg_jaffle_shop_orders"}
+03:26:07.422298 [info ]: DOWNLOADING deferral manifest
+03:26:07.422457 [info ]: Finished loading project [  0.07s]
+03:26:08.207444 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:26:08.681759 [info ]: Started building task graph
+03:26:08.681863 [info ]: Finished building task graph [  0.00s]
+03:26:08.687434 [info ]: Started rendering (3 nodes)
+03:26:08.687523 [info ]: Started model dbt_dmwaniki.customers
+03:26:08.687557 [debug]: Started rendering model dbt_dmwaniki.customers
+03:26:08.687634 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_orders
+03:26:08.687654 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_orders
+03:26:08.687682 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_customers
+03:26:08.687697 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_customers
+03:26:08.693232 [debug]: Compiled SQL for node model.jaffle_shop.customers at target\.lsp\compiled\jaffle_shop\models\marts\customers.sql
+03:26:08.693366 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_orders at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_orders.sql
+03:26:08.693366 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_customers at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_customers.sql
+03:26:08.693558 [debug]: Finished rendering [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:26:08.693614 [info ]: Started analyzing (3 nodes)
+03:26:08.693635 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_orders
+03:26:08.693662 [debug]: Finished rendering [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:26:08.693679 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_customers
+03:26:08.693699 [debug]: Finished rendering [  0.01s] model dbt_dmwaniki.customers [success]
+03:26:08.693711 [info ]: Finished rendering [  0.01s] (3 nodes, 0 skipped, 0 errors)
+03:26:08.693725 [debug]: Started analyzing model dbt_dmwaniki.customers
+03:26:08.694005 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:26:08.694033 [info ]:  Succeeded [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_customers (view)
+03:26:08.694059 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:26:08.694067 [info ]:  Succeeded [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_orders (view)
+03:26:08.694893 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.customers [success]
+03:26:08.694926 [info ]: Finished analyzing [  0.00s] (3 nodes, 0 skipped, 0 errors)
+03:26:08.694939 [info ]:  Succeeded [  0.01s] model dbt_dmwaniki.customers (view)
+03:26:08.702757 [info ]: Started scheduling
+03:26:08.704801 [info ]: Finished scheduling [  0.00s]
+03:26:08.710224 [info ]: Cached model count updated: 3 models (accurate)
+03:26:12.307365 [info ]: Started loading project
+03:26:12.312208 [info ]: Loading ~/.dbt/profiles.yml
+03:26:12.429661 [info ]: Started loading project
+03:26:12.477569 [info ]: Loading ~/.dbt/profiles.yml
+03:26:12.520853 [info ]: Finished loading project [  0.21s]
+03:26:12.838514 [debug]:    Started loading packages
+03:26:13.039435 [debug]:     Loaded [  0.20s] packages
+03:26:13.070266 [info ]: Started parsing
+03:26:13.307377 [info ]: Finished loading project [  0.88s]
+03:26:13.357725 [debug]: Finished parsing models\marts\dim_customers.sql [  0.01s]
+03:26:13.361040 [debug]: Finished parsing models\staging\stg_jaffle_shop_customers.sql [  0.00s]
+03:26:13.384333 [debug]: Finished parsing models\staging\stg_jaffle_shop_orders.sql [  0.02s]
+03:26:13.388430 [info ]: Finished parsing [  0.32s]
+03:26:13.413134 [info ]: DOWNLOADING deferral manifest
+03:26:14.206170 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:26:14.209172 [info ]: Cached model count updated: 3 models (estimate)
+03:26:14.209247 [info ]: Cached model count updated: 3 models (accurate)
+03:26:14.209320 [info ]: Started scheduling
+03:26:14.209505 [info ]: Finished scheduling [  0.00s]
+03:26:14.209563 [debug]: Compilation - 0 nodes selected: {}
+03:26:14.209602 [warn ]: dbt1092: The selection criterion '' does not match any enabled nodes
+03:26:14.209627 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+03:26:14.209652 [info ]: Started scheduling
+03:26:14.209799 [info ]: Finished scheduling [  0.00s]
+03:26:14.219033 [info ]: DOWNLOADING deferral manifest
+03:26:14.979935 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:26:15.827444 [info ]: Started building task graph
+03:26:15.827553 [info ]: Finished building task graph [  0.00s]
+03:26:15.852093 [info ]: Started scheduling
+03:26:15.853034 [info ]: Finished scheduling [  0.00s]
+03:26:15.872752 [info ]: Cached model count updated: 3 models (accurate)
+03:26:17.695617 [info ]: Started loading project
+03:26:17.698997 [info ]: Loading ~/.dbt/profiles.yml
+03:26:17.800209 [info ]: Cached model count updated: 3 models (estimate)
+03:26:17.800280 [info ]: Cached model count updated: 3 models (accurate)
+03:26:17.800340 [info ]: Started scheduling
+03:26:17.803861 [info ]: Finished scheduling [  0.00s]
+03:26:17.803961 [debug]: Compilation - 3 nodes selected: {"model.jaffle_shop.dim_customers", "model.jaffle_shop.stg_jaffle_shop_customers", "model.jaffle_shop.stg_jaffle_shop_orders"}
+03:26:17.806953 [info ]: DOWNLOADING deferral manifest
+03:26:17.807211 [info ]: Finished loading project [  0.11s]
+03:26:18.609243 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:26:19.614818 [info ]: Started building task graph
+03:26:19.614985 [info ]: Finished building task graph [  0.00s]
+03:26:19.615372 [info ]: Started rendering (3 nodes)
+03:26:19.615438 [info ]: Started model dbt_dmwaniki.dim_customers
+03:26:19.615468 [debug]: Started rendering model dbt_dmwaniki.dim_customers
+03:26:19.615541 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_orders
+03:26:19.615580 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_orders
+03:26:19.615618 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_customers
+03:26:19.615643 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_customers
+03:26:19.632129 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_customers at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_customers.sql
+03:26:19.633679 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_orders at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_orders.sql
+03:26:19.634394 [debug]: Finished rendering [  0.02s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:26:19.639605 [info ]: Started analyzing (3 nodes)
+03:26:19.639658 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_customers
+03:26:19.639772 [debug]: Finished rendering [  0.02s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:26:19.639822 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_orders
+03:26:19.648433 [debug]: Compiled SQL for node model.jaffle_shop.dim_customers at target\.lsp\compiled\jaffle_shop\models\marts\dim_customers.sql
+03:26:19.653082 [debug]: Finished rendering [  0.04s] model dbt_dmwaniki.dim_customers [success]
+03:26:19.653149 [info ]: Finished rendering [  0.04s] (3 nodes, 0 skipped, 0 errors)
+03:26:19.657793 [debug]: Started analyzing model dbt_dmwaniki.dim_customers
+03:26:19.658099 [debug]: Finished analyzing [  0.02s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:26:19.658187 [info ]:  Succeeded [  0.04s] model dbt_dmwaniki.stg_jaffle_shop_orders (view)
+03:26:19.659770 [debug]: Finished analyzing [  0.02s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:26:19.659897 [info ]:  Succeeded [  0.04s] model dbt_dmwaniki.stg_jaffle_shop_customers (view)
+03:26:19.673617 [debug]: Finished analyzing [  0.02s] model dbt_dmwaniki.dim_customers [success]
+03:26:19.673767 [info ]: Finished analyzing [  0.03s] (3 nodes, 0 skipped, 0 errors)
+03:26:19.673818 [info ]:  Succeeded [  0.05s] model dbt_dmwaniki.dim_customers (view)
+03:26:19.689597 [info ]: Started scheduling
+03:26:19.689766 [info ]: Finished scheduling [  0.00s]
+03:26:19.695736 [info ]: Cached model count updated: 3 models (accurate)
+03:29:06.801754 [info ]: Loading ~/.dbt/profiles.yml
+03:29:06.863088 [info ]: Started loading project
+03:29:06.864335 [info ]: Loading ~/.dbt/profiles.yml
+03:29:06.872988 [info ]: Started loading project
+03:29:06.874384 [info ]: Loading ~/.dbt/profiles.yml
+03:29:06.874521 [info ]: Finished loading project [  0.01s]
+03:29:06.882836 [debug]:    Started loading packages
+03:29:06.889309 [debug]:     Loaded [  0.01s] packages
+03:29:06.891551 [info ]: Started parsing
+03:29:06.964721 [info ]: Finished loading project [  0.09s]
+03:29:06.972320 [debug]: Finished parsing models\marts\dim_customers.sql [  0.00s]
+03:29:06.974418 [debug]: Finished parsing models\staging\stg_jaffle_shop_customers.sql [  0.00s]
+03:29:06.982084 [debug]: Finished parsing models\staging\stg_jaffle_shop_orders.sql [  0.01s]
+03:29:06.985177 [info ]: Finished parsing [  0.09s]
+03:29:06.995104 [info ]: DOWNLOADING deferral manifest
+03:29:07.792230 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:29:07.797855 [info ]: Cached model count updated: 3 models (estimate)
+03:29:07.797905 [info ]: Cached model count updated: 3 models (accurate)
+03:29:07.798054 [info ]: Started scheduling
+03:29:07.798142 [info ]: Finished scheduling [  0.00s]
+03:29:07.798176 [debug]: Compilation - 0 nodes selected: {}
+03:29:07.798210 [warn ]: dbt1092: The selection criterion '' does not match any enabled nodes
+03:29:07.798231 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+03:29:07.798251 [info ]: Started scheduling
+03:29:07.798346 [info ]: Finished scheduling [  0.00s]
+03:29:07.805074 [info ]: DOWNLOADING deferral manifest
+03:29:08.639041 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:29:10.441397 [info ]: Started building task graph
+03:29:10.441500 [info ]: Finished building task graph [  0.00s]
+03:29:10.452797 [info ]: Started scheduling
+03:29:10.452918 [info ]: Finished scheduling [  0.00s]
+03:29:10.466209 [info ]: Cached model count updated: 3 models (accurate)
+03:29:12.228961 [info ]: Started loading project
+03:29:12.234439 [info ]: Loading ~/.dbt/profiles.yml
+03:29:12.354113 [info ]: Cached model count updated: 3 models (estimate)
+03:29:12.354178 [info ]: Cached model count updated: 3 models (accurate)
+03:29:12.354233 [info ]: Started scheduling
+03:29:12.354352 [info ]: Finished scheduling [  0.00s]
+03:29:12.354399 [debug]: Compilation - 3 nodes selected: {"model.jaffle_shop.dim_customers", "model.jaffle_shop.stg_jaffle_shop_customers", "model.jaffle_shop.stg_jaffle_shop_orders"}
+03:29:12.357305 [info ]: DOWNLOADING deferral manifest
+03:29:12.357394 [info ]: Finished loading project [  0.13s]
+03:29:13.189712 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:29:13.900994 [info ]: Started building task graph
+03:29:13.901193 [info ]: Finished building task graph [  0.00s]
+03:29:13.902891 [info ]: Started rendering (3 nodes)
+03:29:13.903114 [info ]: Started model dbt_dmwaniki.dim_customers
+03:29:13.903169 [debug]: Started rendering model dbt_dmwaniki.dim_customers
+03:29:13.903248 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_orders
+03:29:13.903270 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_orders
+03:29:13.903308 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_customers
+03:29:13.903334 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_customers
+03:29:13.964557 [debug]: Compiled SQL for node model.jaffle_shop.dim_customers at target\.lsp\compiled\jaffle_shop\models\marts\dim_customers.sql
+03:29:13.973790 [debug]: Finished rendering [  0.07s] model dbt_dmwaniki.dim_customers [success]
+03:29:13.973919 [info ]: Started analyzing (3 nodes)
+03:29:13.974116 [debug]: Started analyzing model dbt_dmwaniki.dim_customers
+03:29:13.989696 [debug]: Finished analyzing [  0.02s] model dbt_dmwaniki.dim_customers [success]
+03:29:13.989791 [info ]:  Succeeded [  0.09s] model dbt_dmwaniki.dim_customers (table)
+03:29:14.050987 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_orders at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_orders.sql
+03:29:14.058452 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_customers at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_customers.sql
+03:29:14.063983 [debug]: Finished rendering [  0.16s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:29:14.064109 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_customers
+03:29:14.064898 [debug]: Finished rendering [  0.16s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:29:14.064967 [info ]: Finished rendering [  0.16s] (3 nodes, 0 skipped, 0 errors)
+03:29:14.065060 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_orders
+03:29:14.065137 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:29:14.065336 [info ]:  Succeeded [  0.16s] model dbt_dmwaniki.stg_jaffle_shop_customers (view)
+03:29:14.067822 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:29:14.067890 [info ]: Finished analyzing [  0.09s] (3 nodes, 0 skipped, 0 errors)
+03:29:14.067926 [info ]:  Succeeded [  0.16s] model dbt_dmwaniki.stg_jaffle_shop_orders (view)
+03:29:14.101591 [info ]: Started scheduling
+03:29:14.101746 [info ]: Finished scheduling [  0.00s]
+03:29:14.106327 [info ]: Cached model count updated: 3 models (accurate)
+03:31:03.404768 [info ]: Started loading project
+03:31:03.406912 [info ]: Loading ~/.dbt/profiles.yml
+03:31:03.485029 [info ]: Finished loading project [  0.08s]
+03:31:03.485918 [info ]: Cached model count updated: 3 models (accurate)
+03:31:05.154243 [info ]: Started loading project
+03:31:05.162082 [info ]: Loading ~/.dbt/profiles.yml
+03:31:05.233239 [info ]: Cached model count updated: 3 models (estimate)
+03:31:05.233328 [info ]: Cached model count updated: 3 models (accurate)
+03:31:05.233386 [info ]: Started scheduling
+03:31:05.233613 [info ]: Finished scheduling [  0.00s]
+03:31:05.233667 [debug]: Compilation - 3 nodes selected: {"model.jaffle_shop.dim_customers", "model.jaffle_shop.stg_jaffle_shop_customers", "model.jaffle_shop.stg_jaffle_shop_orders"}
+03:31:05.236008 [info ]: DOWNLOADING deferral manifest
+03:31:05.236121 [info ]: Finished loading project [  0.08s]
+03:31:05.999733 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:31:06.484133 [info ]: Started building task graph
+03:31:06.484235 [info ]: Finished building task graph [  0.00s]
+03:31:06.484433 [info ]: Started rendering (3 nodes)
+03:31:06.484463 [info ]: Started model dbt_dmwaniki.dim_customers
+03:31:06.484518 [debug]: Started rendering model dbt_dmwaniki.dim_customers
+03:31:06.484600 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_orders
+03:31:06.484632 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_orders
+03:31:06.484662 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_customers
+03:31:06.484716 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_customers
+03:31:06.486203 [debug]: Compiled SQL for node model.jaffle_shop.dim_customers at target\.lsp\compiled\jaffle_shop\models\marts\dim_customers.sql
+03:31:06.486339 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.dim_customers [success]
+03:31:06.486400 [info ]: Started analyzing (3 nodes)
+03:31:06.486421 [debug]: Started analyzing model dbt_dmwaniki.dim_customers
+03:31:06.486541 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_orders at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_orders.sql
+03:31:06.486638 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:31:06.486686 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_orders
+03:31:06.487196 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:31:06.487240 [info ]:  Succeeded [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders (view)
+03:31:06.488037 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.dim_customers [success]
+03:31:06.488071 [info ]:  Succeeded [  0.00s] model dbt_dmwaniki.dim_customers (table)
+03:31:06.491354 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_customers at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_customers.sql
+03:31:06.491648 [debug]: Finished rendering [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:31:06.491712 [info ]: Finished rendering [  0.01s] (3 nodes, 0 skipped, 0 errors)
+03:31:06.491770 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_customers
+03:31:06.492501 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:31:06.492547 [info ]: Finished analyzing [  0.01s] (3 nodes, 0 skipped, 0 errors)
+03:31:06.492570 [info ]:  Succeeded [  0.01s] model dbt_dmwaniki.stg_jaffle_shop_customers (view)
+03:31:06.499960 [info ]: Started scheduling
+03:31:06.500084 [info ]: Finished scheduling [  0.00s]
+03:31:06.502449 [info ]: Cached model count updated: 3 models (accurate)
+03:33:04.379085 [info ]: Started loading project
+03:33:04.381390 [info ]: Loading ~/.dbt/profiles.yml
+03:33:04.460972 [info ]: Finished loading project [  0.08s]
+03:33:04.462194 [info ]: Cached model count updated: 3 models (accurate)
+03:33:06.119064 [info ]: Started loading project
+03:33:06.120777 [info ]: Loading ~/.dbt/profiles.yml
+03:33:06.183592 [info ]: Cached model count updated: 3 models (estimate)
+03:33:06.183643 [info ]: Cached model count updated: 3 models (accurate)
+03:33:06.183703 [info ]: Started scheduling
+03:33:06.183826 [info ]: Finished scheduling [  0.00s]
+03:33:06.183868 [debug]: Compilation - 3 nodes selected: {"model.jaffle_shop.dim_customers", "model.jaffle_shop.stg_jaffle_shop_customers", "model.jaffle_shop.stg_jaffle_shop_orders"}
+03:33:06.185531 [info ]: DOWNLOADING deferral manifest
+03:33:06.185769 [info ]: Finished loading project [  0.07s]
+03:33:06.705038 [info ]: Loading ~/.dbt/profiles.yml
+03:33:07.065693 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:33:07.077906 [info ]: Cached model count updated: 3 models (accurate)
+03:33:07.078732 [info ]: Waiting for lease on 'target' directory
+03:33:07.210967 [info ]: Started loading project
+03:33:07.212564 [info ]: Loading ~/.dbt/profiles.yml
+03:33:07.224668 [info ]: Started loading project
+03:33:07.226477 [info ]: Loading ~/.dbt/profiles.yml
+03:33:07.226743 [info ]: Finished loading project [  0.02s]
+03:33:07.235334 [debug]:    Started loading packages
+03:33:07.240323 [debug]:     Loaded [  0.00s] packages
+03:33:07.242276 [info ]: Started parsing
+03:33:07.318009 [info ]: Finished loading project [  0.09s]
+03:33:07.321777 [debug]: Finished parsing models\marts\dim_customers.sql [  0.00s]
+03:33:07.323046 [debug]: Finished parsing models\staging\stg_jaffle_shop_customers.sql [  0.00s]
+03:33:07.326899 [debug]: Finished parsing models\staging\stg_jaffle_shop_orders.sql [  0.00s]
+03:33:07.329260 [info ]: Finished parsing [  0.09s]
+03:33:07.334274 [info ]: DOWNLOADING deferral manifest
+03:33:08.120154 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:33:08.122060 [info ]: Cached model count updated: 3 models (estimate)
+03:33:08.122101 [info ]: Cached model count updated: 3 models (accurate)
+03:33:08.122149 [info ]: Started scheduling
+03:33:08.122210 [info ]: Finished scheduling [  0.00s]
+03:33:08.122244 [debug]: Compilation - 0 nodes selected: {}
+03:33:08.122266 [warn ]: dbt1092: The selection criterion '' does not match any enabled nodes
+03:33:08.122280 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+03:33:08.122292 [info ]: Started scheduling
+03:33:08.122371 [info ]: Finished scheduling [  0.00s]
+03:33:08.124534 [info ]: DOWNLOADING deferral manifest
+03:33:08.886157 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:33:09.301183 [info ]: Started building task graph
+03:33:09.301245 [info ]: Finished building task graph [  0.00s]
+03:33:09.308208 [info ]: Started scheduling
+03:33:09.308312 [info ]: Finished scheduling [  0.00s]
+03:33:09.309495 [info ]: Cached model count updated: 3 models (accurate)
+03:33:10.981540 [info ]: Started loading project
+03:33:10.984063 [info ]: Loading ~/.dbt/profiles.yml
+03:33:11.047267 [info ]: Cached model count updated: 3 models (estimate)
+03:33:11.047315 [info ]: Cached model count updated: 3 models (accurate)
+03:33:11.047370 [info ]: Started scheduling
+03:33:11.047509 [info ]: Finished scheduling [  0.00s]
+03:33:11.047555 [debug]: Compilation - 3 nodes selected: {"model.jaffle_shop.dim_customers", "model.jaffle_shop.stg_jaffle_shop_customers", "model.jaffle_shop.stg_jaffle_shop_orders"}
+03:33:11.049148 [info ]: DOWNLOADING deferral manifest
+03:33:11.049469 [info ]: Finished loading project [  0.07s]
+03:33:11.773683 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:33:12.198114 [info ]: Started building task graph
+03:33:12.198238 [info ]: Finished building task graph [  0.00s]
+03:33:12.198541 [info ]: Started rendering (3 nodes)
+03:33:12.198572 [info ]: Started model dbt_dmwaniki.dim_customers
+03:33:12.198589 [debug]: Started rendering model dbt_dmwaniki.dim_customers
+03:33:12.198620 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_orders
+03:33:12.198629 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_orders
+03:33:12.198641 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_customers
+03:33:12.198648 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_customers
+03:33:12.201145 [debug]: Compiled SQL for node model.jaffle_shop.dim_customers at target\.lsp\compiled\jaffle_shop\models\marts\dim_customers.sql
+03:33:12.201341 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.dim_customers [success]
+03:33:12.201396 [info ]: Started analyzing (3 nodes)
+03:33:12.201414 [debug]: Started analyzing model dbt_dmwaniki.dim_customers
+03:33:12.201658 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_customers at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_customers.sql
+03:33:12.201623 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_orders at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_orders.sql
+03:33:12.201802 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:33:12.201844 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_customers
+03:33:12.201879 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:33:12.201899 [info ]: Finished rendering [  0.00s] (3 nodes, 0 skipped, 0 errors)
+03:33:12.201915 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_orders
+03:33:12.202250 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:33:12.202291 [info ]:  Succeeded [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers (view)
+03:33:12.202316 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:33:12.202323 [info ]:  Succeeded [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders (view)
+03:33:12.202861 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.dim_customers [success]
+03:33:12.202890 [info ]: Finished analyzing [  0.00s] (3 nodes, 0 skipped, 0 errors)
+03:33:12.202900 [info ]:  Succeeded [  0.00s] model dbt_dmwaniki.dim_customers (table)
+03:33:12.209214 [info ]: Started scheduling
+03:33:12.209385 [info ]: Finished scheduling [  0.00s]
+03:33:12.211658 [info ]: Cached model count updated: 3 models (accurate)
+03:38:35.769667 [info ]: Loading ~/.dbt/profiles.yml
+03:38:35.850020 [info ]: Started loading project
+03:38:35.850865 [info ]: Loading ~/.dbt/profiles.yml
+03:38:35.861635 [info ]: Started loading project
+03:38:35.863352 [info ]: Loading ~/.dbt/profiles.yml
+03:38:35.863607 [info ]: Finished loading project [  0.01s]
+03:38:35.874546 [debug]:    Started loading packages
+03:38:35.879747 [debug]:     Loaded [  0.01s] packages
+03:38:35.882014 [info ]: Started parsing
+03:38:35.955170 [info ]: Finished loading project [  0.09s]
+03:38:35.963197 [debug]: Finished parsing models\marts\dim_customers.sql [  0.00s]
+03:38:35.964661 [debug]: Finished parsing models\staging\stg_jaffle_shop_customers.sql [  0.00s]
+03:38:35.970608 [debug]: Finished parsing models\staging\stg_jaffle_shop_orders.sql [  0.01s]
+03:38:35.975162 [info ]: Finished parsing [  0.09s]
+03:38:35.986700 [info ]: DOWNLOADING deferral manifest
+03:38:36.759986 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:38:36.761807 [info ]: Cached model count updated: 3 models (estimate)
+03:38:36.761862 [info ]: Cached model count updated: 3 models (accurate)
+03:38:36.761933 [info ]: Started scheduling
+03:38:36.762054 [info ]: Finished scheduling [  0.00s]
+03:38:36.762095 [debug]: Compilation - 0 nodes selected: {}
+03:38:36.762133 [warn ]: dbt1092: The selection criterion '' does not match any enabled nodes
+03:38:36.762167 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+03:38:36.762199 [info ]: Started scheduling
+03:38:36.762315 [info ]: Finished scheduling [  0.00s]
+03:38:36.764223 [info ]: DOWNLOADING deferral manifest
+03:38:37.521109 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:38:37.924642 [info ]: Started building task graph
+03:38:37.924697 [info ]: Finished building task graph [  0.00s]
+03:38:37.928439 [info ]: Started scheduling
+03:38:37.928495 [info ]: Finished scheduling [  0.00s]
+03:38:37.931455 [info ]: Cached model count updated: 3 models (accurate)
+03:38:39.587647 [info ]: Started loading project
+03:38:39.588512 [info ]: Loading ~/.dbt/profiles.yml
+03:38:39.618407 [info ]: Cached model count updated: 3 models (estimate)
+03:38:39.618443 [info ]: Cached model count updated: 3 models (accurate)
+03:38:39.618473 [info ]: Started scheduling
+03:38:39.618537 [info ]: Finished scheduling [  0.00s]
+03:38:39.618554 [debug]: Compilation - 3 nodes selected: {"model.jaffle_shop.dim_customers", "model.jaffle_shop.stg_jaffle_shop_customers", "model.jaffle_shop.stg_jaffle_shop_orders"}
+03:38:39.619579 [info ]: DOWNLOADING deferral manifest
+03:38:39.619755 [info ]: Finished loading project [  0.03s]
+03:38:40.353417 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:38:40.806571 [info ]: Started building task graph
+03:38:40.806743 [info ]: Finished building task graph [  0.00s]
+03:38:40.807074 [info ]: Started rendering (3 nodes)
+03:38:40.807140 [info ]: Started model dbt_dmwaniki.dim_customers
+03:38:40.807177 [debug]: Started rendering model dbt_dmwaniki.dim_customers
+03:38:40.807242 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_orders
+03:38:40.807259 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_orders
+03:38:40.807283 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_customers
+03:38:40.807296 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_customers
+03:39:07.089982 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_customers at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_customers.sql
+03:39:07.090670 [debug]: Finished rendering [ 26.28s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:39:07.090830 [info ]: Started analyzing (3 nodes)
+03:39:07.090867 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_customers
+03:39:07.093454 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:39:07.093612 [info ]:  Succeeded [ 26.29s] model dbt_dmwaniki.stg_jaffle_shop_customers (view)
+03:39:07.094997 [debug]: Compiled SQL for node model.jaffle_shop.dim_customers at target\.lsp\compiled\jaffle_shop\models\marts\dim_customers.sql
+03:39:07.125184 [debug]: Finished rendering [ 26.32s] model dbt_dmwaniki.dim_customers [success]
+03:39:07.125252 [debug]: Started analyzing model dbt_dmwaniki.dim_customers
+03:39:07.130765 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_orders at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_orders.sql
+03:39:07.132386 [debug]: Finished rendering [ 26.33s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:39:07.132427 [info ]: Finished rendering [ 26.33s] (3 nodes, 0 skipped, 0 errors)
+03:39:07.132463 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_orders
+03:39:07.132824 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:39:07.132910 [info ]:  Succeeded [ 26.32s] model dbt_dmwaniki.stg_jaffle_shop_orders (view)
+03:39:07.133598 [debug]: Finished analyzing [  0.01s] model dbt_dmwaniki.dim_customers [success]
+03:39:07.133633 [info ]: Finished analyzing [  0.04s] (3 nodes, 0 skipped, 0 errors)
+03:39:07.133651 [info ]:  Succeeded [ 26.32s] model dbt_dmwaniki.dim_customers (table)
+03:39:07.141790 [info ]: Started scheduling
+03:39:07.141930 [info ]: Finished scheduling [  0.00s]
+03:39:07.145645 [info ]: Cached model count updated: 3 models (accurate)
+==================== 2026-05-15T03:40:10.336776Z | b94fdcb7-b1ef-4aaf-91f9-3c870455f12b ====================
+03:40:10.338928 [info ]: Starting dbt LSP server
+03:40:10.340236 [info ]: Connecting to LSP client on port 8000
+03:40:10.345810 [info ]: Successfully connected to LSP client
+03:40:10.345881 [info ]: Creating LSP service...
+03:40:10.539166 [info ]: Creating LSP server...
+03:40:10.539236 [info ]: Starting LSP server...
+03:40:10.764987 [info ]: Loading ~/.dbt/profiles.yml
+03:40:12.290462 [info ]: Waiting for lease on 'target' directory
+03:40:12.538293 [info ]: Started loading project
+03:40:12.542193 [info ]: Loading ~/.dbt/profiles.yml
+03:40:12.560854 [debug]:    Started loading packages
+03:40:12.577066 [debug]:     Loaded [  0.02s] packages
+03:40:12.594433 [info ]: Started parsing
+03:40:12.727309 [info ]: Finished loading project [  0.19s]
+03:40:12.791638 [debug]: Finished parsing models\marts\dim_customers.sql [  0.03s]
+03:40:12.792745 [debug]: Finished parsing models\staging\stg_jaffle_shop_customers.sql [  0.00s]
+03:40:12.812500 [debug]: Finished parsing models\staging\stg_jaffle_shop_orders.sql [  0.02s]
+03:40:12.822116 [info ]: Finished parsing [  0.23s]
+03:40:12.835895 [info ]: DOWNLOADING deferral manifest
+03:40:13.627117 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:40:13.629883 [info ]: Cached model count updated: 3 models (estimate)
+03:40:13.629920 [info ]: Cached model count updated: 3 models (accurate)
+03:40:13.633850 [info ]: Started scheduling
+03:40:13.638049 [info ]: Finished scheduling [  0.00s]
+03:40:13.638847 [debug]: Compilation - 3 nodes selected: {"model.jaffle_shop.dim_customers", "model.jaffle_shop.stg_jaffle_shop_customers", "model.jaffle_shop.stg_jaffle_shop_orders"}
+03:40:13.638914 [info ]: Started scheduling
+03:40:13.639149 [info ]: Finished scheduling [  0.00s]
+03:40:13.649841 [info ]: DOWNLOADING deferral manifest
+03:40:14.408761 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:40:14.919846 [info ]: Started building task graph
+03:40:14.925208 [info ]: Finished building task graph [  0.01s]
+03:40:14.941012 [info ]: Started rendering (3 nodes)
+03:40:14.943872 [info ]: Started model dbt_dmwaniki.dim_customers
+03:40:14.944919 [debug]: Started rendering model dbt_dmwaniki.dim_customers
+03:40:14.945975 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_orders
+03:40:14.946026 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_orders
+03:40:14.946090 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_customers
+03:40:14.946115 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_customers
+03:40:14.960344 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_customers at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_customers.sql
+03:40:14.960633 [debug]: Compiled SQL for node model.jaffle_shop.dim_customers at target\.lsp\compiled\jaffle_shop\models\marts\dim_customers.sql
+03:40:14.960374 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_orders at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_orders.sql
+03:40:14.965832 [debug]: Finished rendering [  0.02s] model dbt_dmwaniki.dim_customers [success]
+03:40:14.966596 [info ]: Started analyzing (3 nodes)
+03:40:14.966650 [debug]: Started analyzing model dbt_dmwaniki.dim_customers
+03:40:14.966729 [debug]: Finished rendering [  0.02s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:40:14.966765 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_orders
+03:40:14.967074 [debug]: Finished rendering [  0.02s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:40:14.967108 [info ]: Finished rendering [  0.03s] (3 nodes, 0 skipped, 0 errors)
+03:40:14.967330 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_customers
+03:40:15.030684 [debug]: Finished analyzing [  0.06s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:40:15.030919 [info ]:  Succeeded [  0.08s] model dbt_dmwaniki.stg_jaffle_shop_orders (view)
+03:40:15.030974 [debug]: Finished analyzing [  0.06s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:40:15.030988 [info ]:  Succeeded [  0.08s] model dbt_dmwaniki.stg_jaffle_shop_customers (view)
+03:40:15.048636 [debug]: Finished analyzing [  0.08s] model dbt_dmwaniki.dim_customers [success]
+03:40:15.048729 [info ]: Finished analyzing [  0.08s] (3 nodes, 0 skipped, 0 errors)
+03:40:15.048763 [info ]:  Succeeded [  0.10s] model dbt_dmwaniki.dim_customers (table)
+03:40:15.071374 [info ]: Started scheduling
+03:40:15.071455 [info ]: Finished scheduling [  0.00s]
+03:40:15.075084 [info ]: Cached model count updated: 3 models (accurate)
+03:40:16.722071 [info ]: Started loading project
+03:40:16.723493 [info ]: Loading ~/.dbt/profiles.yml
+03:40:16.768447 [info ]: Cached model count updated: 3 models (estimate)
+03:40:16.768481 [info ]: Cached model count updated: 3 models (accurate)
+03:40:16.768510 [info ]: Started scheduling
+03:40:16.768580 [info ]: Finished scheduling [  0.00s]
+03:40:16.768605 [debug]: Compilation - 3 nodes selected: {"model.jaffle_shop.dim_customers", "model.jaffle_shop.stg_jaffle_shop_customers", "model.jaffle_shop.stg_jaffle_shop_orders"}
+03:40:16.771866 [info ]: DOWNLOADING deferral manifest
+03:40:16.771945 [info ]: Finished loading project [  0.05s]
+03:40:17.521212 [warn ]: dbt1203: Failed to download deferral manifest from the dbt platform for project 70471823582064, continuing without deferral. 404 Not Found: No deferral environment defined for project with ID 70471823582064 To target a specific environment, set `defer-env-id` in your dbt_project.yml under the `dbt-cloud` block.
+03:40:17.928777 [info ]: Started building task graph
+03:40:17.928968 [info ]: Finished building task graph [  0.00s]
+03:40:17.929445 [info ]: Started rendering (3 nodes)
+03:40:17.929519 [info ]: Started model dbt_dmwaniki.dim_customers
+03:40:17.929562 [debug]: Started rendering model dbt_dmwaniki.dim_customers
+03:40:17.929646 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_orders
+03:40:17.929682 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_orders
+03:40:17.929728 [info ]: Started model dbt_dmwaniki.stg_jaffle_shop_customers
+03:40:17.929753 [debug]: Started rendering model dbt_dmwaniki.stg_jaffle_shop_customers
+03:40:17.931093 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_orders at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_orders.sql
+03:40:17.931092 [debug]: Compiled SQL for node model.jaffle_shop.stg_jaffle_shop_customers at target\.lsp\compiled\jaffle_shop\models\staging\stg_jaffle_shop_customers.sql
+03:40:17.931199 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:40:17.931264 [info ]: Started analyzing (3 nodes)
+03:40:17.931279 [debug]: Compiled SQL for node model.jaffle_shop.dim_customers at target\.lsp\compiled\jaffle_shop\models\marts\dim_customers.sql
+03:40:17.931287 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_customers
+03:40:17.931327 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:40:17.931361 [debug]: Started analyzing model dbt_dmwaniki.stg_jaffle_shop_orders
+03:40:17.931401 [debug]: Finished rendering [  0.00s] model dbt_dmwaniki.dim_customers [success]
+03:40:17.931428 [info ]: Finished rendering [  0.00s] (3 nodes, 0 skipped, 0 errors)
+03:40:17.931445 [debug]: Started analyzing model dbt_dmwaniki.dim_customers
+03:40:17.931923 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers [success]
+03:40:17.931974 [info ]:  Succeeded [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_customers (view)
+03:40:17.932027 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders [success]
+03:40:17.932047 [info ]:  Succeeded [  0.00s] model dbt_dmwaniki.stg_jaffle_shop_orders (view)
+03:40:17.932557 [debug]: Finished analyzing [  0.00s] model dbt_dmwaniki.dim_customers [success]
+03:40:17.932594 [info ]: Finished analyzing [  0.00s] (3 nodes, 0 skipped, 0 errors)
+03:40:17.932610 [info ]:  Succeeded [  0.00s] model dbt_dmwaniki.dim_customers (table)
+03:40:17.942794 [info ]: Started scheduling
+03:40:17.942961 [info ]: Finished scheduling [  0.00s]
+03:40:17.947487 [info ]: Cached model count updated: 3 models (accurate)
